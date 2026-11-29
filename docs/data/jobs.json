@@ -87371,6 +87371,45 @@
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027198"
   },
+  "cisco:8024ca61eb98": {
+   "company": "Cisco",
+   "employment_type": "Full-time",
+   "first_seen": "2026-11-29",
+   "location": "KA, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "3+ years formal people management",
+     "8+ years industry experience",
+     "People-manager role"
+    ],
+    "keywords": [
+     "Java",
+     "Python",
+     "Microservices",
+     "Cloud",
+     "Agile"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time from 1 day to 2–3 hours, directly improving operational efficiency.",
+    "reasons": [
+     "Senior Software Engineer role",
+     "Experience with Java and microservices",
+     "Experience with AI-driven workflows"
+    ],
+    "score": 40,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-11-29",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Leader, Software Engineering",
+   "url": "https://careers.cisco.com/global/en/job/2031224"
+  },
   "cisco:815adcde107e": {
    "company": "Cisco",
    "detail_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Senior-Software-Engineer---Java--Security---SD-WAN-Platform-from-8--Years_2013058",
@@ -130915,6 +130954,45 @@
    "title": "Senior Software Engineer - 3 (Billing)",
    "url": "https://exotel.recruiterbox.com/jobs/fk0zlbi?fjb_hash=ezLpq610"
   },
+  "exotel:0e5f65e5b209": {
+   "company": "Exotel",
+   "first_seen": "2026-11-29",
+   "location": "Gurugram, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Fullstack development experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "SQL",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot backend expertise",
+     "REST API and microservices development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-11-29",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Fullstack Developer",
+   "url": "https://www.naukri.com/job-listings-fullstack-developer-exotel-gurugram-1-to-5-years-221026027814",
+   "workplace": "Work From Office"
+  },
   "exotel:7903b3a31672": {
    "company": "Exotel",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4478893529",
@@ -149812,6 +149890,40 @@
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4472943383"
   },
+  "harphil-software-solutions:b7d3e9c79e72": {
+   "comp": "₹8L - ₹12L / yr",
+   "company": "Harphil Software Solutions",
+   "first_seen": "2026-11-29",
+   "location": "Hyderabad(HITEC City), India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "MongoDB",
+     "Express.js"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Java backend expertise",
+     "Senior Software Engineer title",
+     "Enterprise-scale system architecture"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-11-29",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "MERN Stack Developer",
+   "url": "https://www.naukri.com/job-listings-mern-stack-developer-harphil-software-solutions-hyderabad-3-to-6-years-301126000709",
+   "workplace": "Work From Office"
+  },
   "harris-computer:89b39d2464a5": {
    "company": "Harris Computer",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4476140726",
@@ -156580,6 +156692,30 @@
    "company": "Hitachi Digital Services",
    "first_seen": "2026-11-27",
    "location": "Hyderabad, Pune, Bengaluru, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Full stack experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "REST API and microservices development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -157628,6 +157764,31 @@
    "company": "Hotelhub",
    "first_seen": "2026-11-27",
    "location": "KA, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "C#",
+     "ASP.NET",
+     "MS SQL Server"
+    ],
+    "keywords": [
+     "REST API",
+     "Microservices",
+     "Git",
+     "CI/CD",
+     "Unit Testing"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through request restructuring and Redis caching.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Microservices and REST API design",
+     "Database query optimization"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
    "posted_at": "2026-11-27",
    "role": "software",
    "soft_dedupe": true,
@@ -174085,6 +174246,29 @@
    "company": "Insight",
    "first_seen": "2026-11-27",
    "location": "HR, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "REST API",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I have 6+ years of experience architecting enterprise-scale Java microservices, including a project where I optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience in backend systems",
+     "Expertise in Java and Spring Boot microservices",
+     "Proven track record in cloud-native development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "software",
    "soft_dedupe": true,
@@ -175510,6 +175694,26 @@
    "company": "Intellimation Ai Software",
    "first_seen": "2026-11-28",
    "location": "Pune, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time from 1 day to 2–3 hours, improving efficiency by ~75%.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Architected enterprise-scale backend systems",
+     "Led cross-functional teams and feature development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -179006,6 +179210,28 @@
    "employment_type": "Full-time",
    "first_seen": "2026-11-27",
    "location": "KL, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Full stack development"
+    ],
+    "keywords": [
+     "Java",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of Java backend experience",
+     "Experience with REST APIs and microservices"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "fullstack",
    "soft_dedupe": true,
@@ -179232,6 +179458,27 @@
    "employment_type": "Full-time",
    "first_seen": "2026-11-27",
    "location": "MH, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Fixed Income domain",
+     "Financial services experience"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of Java experience",
+     "Enterprise-scale backend systems"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -181012,6 +181259,45 @@
    "tier": "mid",
    "title": "Product Engineer",
    "url": "https://www.linkedin.com/jobs/view/4443340535"
+  },
+  "johnson-johnson:35f3d4141bb5": {
+   "company": "Johnson & Johnson",
+   "first_seen": "2026-11-29",
+   "location": "Hyderabad, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Full stack experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "SQL",
+     "AWS",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time by 75% and enabled a $10M ARR renewal at my previous role.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-11-29",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Full Stack Developer",
+   "url": "https://www.naukri.com/job-listings-senior-full-stack-developer-johnson-johnson-hyderabad-6-to-10-years-291126004053",
+   "workplace": "Work From Office"
   },
   "josh-software:5f73ef58df08": {
    "company": "Josh Software",
@@ -188047,6 +188333,31 @@
    "company": "Knot Solutions",
    "first_seen": "2026-11-27",
    "location": "TS, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "12-15 years experience",
+     "Angular 8",
+     "JBoss/WebLogic/WebSphere"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "Hibernate",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security fix time by 75% and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture experience"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -189075,6 +189386,25 @@
    "company": "Kumaran Systems",
    "first_seen": "2026-11-28",
    "location": "Hyderabad, Chennai, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time from 1 day to 2–3 hours, a 75% improvement.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "Java expertise",
+     "6+ years of experience"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -189276,6 +189606,23 @@
    "company": "Kumaran Systems",
    "first_seen": "2026-11-28",
    "location": "Hyderabad, Chennai, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led remediation for 1,200+ security vulnerabilities.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Enterprise-scale backend systems"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "software",
    "soft_dedupe": true,
@@ -189330,6 +189677,23 @@
    "company": "Kumaran Systems",
    "first_seen": "2026-11-28",
    "location": "Hyderabad, Chennai, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to enable a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Enterprise-scale backend systems"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "software",
    "soft_dedupe": true,
@@ -190827,6 +191191,31 @@
    "company": "Legion",
    "first_seen": "2026-11-27",
    "location": "MH, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "React frontend",
+     "AngularJS",
+     "JavaScript"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "MySQL",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Backend performance optimization with Redis and JVM tuning",
+     "Experience with AWS and microservices architecture"
+    ],
+    "score": 65,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "fullstack",
    "soft_dedupe": true,
@@ -203370,6 +203759,29 @@
    "company": "Mercedes-Benz Group",
    "first_seen": "2026-11-27",
    "location": "KA, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "Kubernetes"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "REST API",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40% for a BPM platform.",
+    "reasons": [
+     "Extensive experience with Java and Spring Boot microservices",
+     "Proven track record with AWS cloud-native development",
+     "Strong background in REST API design and performance optimization"
+    ],
+    "score": 95,
+    "verdict": "strong"
+   },
    "posted_at": "2026-11-27",
    "role": "platform",
    "soft_dedupe": true,
@@ -206403,6 +206815,31 @@
    "company": "Mlops Solutions",
    "first_seen": "2026-11-28",
    "location": "Pune, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "Solace",
+     "Cucumber",
+     "Ansible"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Docker",
+     "Jenkins"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security fix time by 75% and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of Java development",
+     "Spring Boot microservices in production",
+     "Experience with OAuth 2.0 and security vulnerability management"
+    ],
+    "score": 85,
+    "verdict": "strong"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -211523,6 +211960,30 @@
    "employment_type": "Full-time",
    "first_seen": "2026-11-27",
    "location": "RJ, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Full stack experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience architecting backend systems",
+     "Java and Spring Boot expertise",
+     "REST API and microservices development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -212361,6 +212822,29 @@
    "company": "Natobotics Technologies",
    "first_seen": "2026-11-27",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "REST API",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "6+ years of experience in Java backend development",
+     "Expertise in Spring Boot and Microservices",
+     "Proven track record in enterprise-scale system architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "software",
    "soft_dedupe": true,
@@ -214810,6 +215294,26 @@
    "employment_type": "Full-time",
    "first_seen": "2026-11-27",
    "location": "KA, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Angular"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led a team to remediate 1,200+ security vulnerabilities, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "Java backend expertise",
+     "6+ years of experience"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -227240,6 +227744,23 @@
    "company": "Opel Systems And Consultants",
    "first_seen": "2026-11-28",
    "location": "Navi Mumbai, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "software",
    "soft_dedupe": true,
@@ -229917,6 +230438,27 @@
    "company": "OpzGen Technologies",
    "first_seen": "2026-11-28",
    "location": "Indore, Hyderabad, Ahmedabad, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "Java and Spring Boot expertise",
+     "Microservices architecture experience"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -237684,6 +238226,37 @@
    "title": "Senior Software Engineer",
    "url": "https://careers.personcentredsoftware.com/jobs/8680866-senior-software-engineer"
   },
+  "pexrise-solutions:4f03337183a6": {
+   "company": "Pexrise Solutions",
+   "first_seen": "2026-11-29",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "6+ years of experience in backend systems",
+     "Senior Software Engineer title",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-11-29",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://www.naukri.com/job-listings-senior-software-engineer-pexrise-solutions-bengaluru-7-to-12-years-041125012144",
+   "workplace": "Work From Office"
+  },
   "pfi-innovation-centre-india:18f35c48271a": {
    "company": "PFI Innovation Centre India",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4480558090",
@@ -238800,6 +239373,26 @@
    "company": "Pitangent Analytics & Technology Solutions",
    "first_seen": "2026-11-28",
    "location": "Kolkata, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java 17 and Spring Boot expertise",
+     "Microservices architecture and REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -242553,6 +243146,31 @@
    "company": "Prodapt Solutions",
    "first_seen": "2026-11-27",
    "location": "MH, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Full stack experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I have 6+ years of experience building enterprise-scale Java microservices, including architecting a delegation service that reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience architecting backend systems",
+     "Java and Spring Boot expertise",
+     "Experience with REST APIs and microservices"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "fullstack",
    "soft_dedupe": true,
@@ -245595,6 +246213,25 @@
    "company": "Q1 Technologies",
    "first_seen": "2026-11-27",
    "location": "Pune, Chennai, Bengaluru, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "ABAP",
+     "SAP ecosystem"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Title mismatch",
+     "Primary language mismatch",
+     "Full description"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
    "posted_at": "2026-11-27",
    "role": "software",
    "soft_dedupe": true,
@@ -245663,6 +246300,26 @@
    "company": "Q1 Technologies",
    "first_seen": "2026-11-27",
    "location": "Hyderabad, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led remediation for 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of backend experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "software",
    "soft_dedupe": true,
@@ -247721,6 +248378,27 @@
    "company": "Quest Global",
    "first_seen": "2026-11-28",
    "location": "Pune, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Angular",
+     "Kotlin"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to enable a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "REST API and microservices development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -253614,6 +254292,29 @@
    "company": "Rishabh Jain",
    "first_seen": "2026-11-27",
    "location": "Noida(Sector 63), India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Full stack experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Enterprise-scale backend systems"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "fullstack",
    "soft_dedupe": true,
@@ -254163,6 +254864,31 @@
    "employment_type": "Full-time",
    "first_seen": "2026-11-27",
    "location": "TN, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "React frontend",
+     "Modern JavaScript/TypeScript",
+     "SPA architecture"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "PostgreSQL",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a no-fix vulnerability support system for a security console, directly enabling a $10M ARR renewal while leading end-to-end feature development.",
+    "reasons": [
+     "Strong Java and Spring Boot backend expertise",
+     "Proven experience with REST API design and database optimization",
+     "Direct ownership of end-to-end feature delivery"
+    ],
+    "score": 65,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "fullstack",
    "soft_dedupe": true,
@@ -259711,6 +260437,42 @@
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4482634010"
   },
+  "scoutit:deaea991e5d8": {
+   "company": "Scoutit",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4495614184",
+   "first_seen": "2026-11-29",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "Angular",
+     "TypeScript"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Java and Spring Boot backend expertise",
+     "REST API design and performance optimization",
+     "6+ years of enterprise software engineering"
+    ],
+    "score": 65,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-11-29",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4495614184"
+  },
   "scrrum-labs:63bc81399739": {
    "company": "Scrrum Labs",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4480614540",
@@ -263908,6 +264670,23 @@
    "company": "Shree Hr Consultancy Services",
    "first_seen": "2026-11-28",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led a team to remediate 1,200+ security vulnerabilities, enabling a $10M ARR renewal.",
+    "reasons": [
+     "6+ years of experience in backend development",
+     "Expertise in Java and Spring Boot microservices",
+     "Proven leadership in cross-functional team projects"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "backend",
    "soft_dedupe": true,
@@ -265906,6 +266685,26 @@
    "company": "Sirahu Technologies",
    "first_seen": "2026-11-28",
    "location": "Madurai, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led remediation for 1,200+ security vulnerabilities.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -269199,6 +269998,26 @@
    "company": "Somnetics",
    "first_seen": "2026-11-27",
    "location": "WB, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "React frontend"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "REST API and microservices architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -269212,6 +270031,26 @@
    "company": "Somnetics",
    "first_seen": "2026-11-27",
    "location": "WB, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "PHP",
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of Java experience",
+     "Spring Boot microservices"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
    "posted_at": "2026-11-27",
    "role": "java",
    "soft_dedupe": true,
@@ -275506,6 +276345,23 @@
    "company": "Superpe",
    "first_seen": "2026-11-28",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a no-fix vulnerability support system for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Enterprise-scale backend systems"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "backend",
    "soft_dedupe": true,
@@ -277339,6 +278195,29 @@
    "company": "Synechron",
    "first_seen": "2026-11-28",
    "location": "Pune, Chennai, Bengaluru, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "SQL",
+     "Microservices",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "6+ years of backend development experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture delivery"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "software",
    "soft_dedupe": true,
@@ -279182,6 +280061,45 @@
    "title": "Java Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4472894171"
   },
+  "talentgigs:acd78c567e2a": {
+   "company": "Talentgigs",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4495612475",
+   "first_seen": "2026-11-29",
+   "location": "Pune District, Maharashtra, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "description",
+    "gaps": [
+     "Angular 2+ frontend framework",
+     "IBM MQ or Kafka messaging",
+     "Full stack development experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "PostgreSQL",
+     "Oracle SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time by 75% and delivered a delegation microservice that reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Microservices architecture expertise",
+     "Experience with Oracle SQL and PostgreSQL"
+    ],
+    "score": 65,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-11-29",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java - Fullstack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4495612475"
+  },
   "talentgigs:b4c2e72d630c": {
    "company": "Talentgigs",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4481312200",
@@ -280420,6 +281338,23 @@
    "company": "Tarlan Ai",
    "first_seen": "2026-11-28",
    "location": "Bengaluru(Koramangala), India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security fix time by 75% and delivered a delegation microservice that reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience in backend systems",
+     "Expertise in Java and Spring Boot microservices",
+     "Proven track record in enterprise-scale architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "backend",
    "soft_dedupe": true,
@@ -280493,6 +281428,27 @@
    "company": "Tata Advanced Systems (TASL)",
    "first_seen": "2026-11-28",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-11-29",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "HMI development",
+     "Embedded systems"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security fix time by 75% and delivered a delegation microservice that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and backend systems expertise",
+     "Experience in enterprise-scale software development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-11-27",
    "role": "software",
    "soft_dedupe": true,
@@ -320625,12 +321581,12 @@
   },
   "Agoda": {
    "best": 357,
-   "last": 329,
+   "last": 328,
    "last_ok": "2026-11-29"
   },
   "Airbnb": {
    "best": 217,
-   "last": 200,
+   "last": 199,
    "last_ok": "2026-11-29"
   },
   "Amazon": {
@@ -320735,7 +321691,7 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 376,
+   "last": 375,
    "last_ok": "2026-11-29"
   },
   "Expedia": {
@@ -320815,7 +321771,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 282,
-   "last": 86,
+   "last": 35,
    "last_ok": "2026-11-29"
   },
   "Intel": {
@@ -320830,7 +321786,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 482,
-   "last": 134,
+   "last": 30,
    "last_ok": "2026-11-29"
   },
   "Lowe's": {
@@ -320875,12 +321831,12 @@
   },
   "Naukri (JobSpy)": {
    "best": 399,
-   "last": 195,
+   "last": 197,
    "last_ok": "2026-11-29"
   },
   "Netskope": {
    "best": 151,
-   "last": 123,
+   "last": 124,
    "last_ok": "2026-11-29"
   },
   "New Relic": {
@@ -320939,8 +321895,8 @@
    "last_ok": "2026-11-29"
   },
   "Rubrik": {
-   "best": 232,
-   "last": 232,
+   "best": 238,
+   "last": 238,
    "last_ok": "2026-11-29"
   },
   "Sabre": {
@@ -320955,7 +321911,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 317,
+   "last": 311,
    "last_ok": "2026-11-29"
   },
   "Sarvam AI": {
@@ -321015,7 +321971,7 @@
   },
   "Waymo": {
    "best": 382,
-   "last": 353,
+   "last": 352,
    "last_ok": "2026-11-29"
   },
   "Wells Fargo": {
@@ -321049,6 +322005,6 @@
    "last_ok": "2026-11-25"
   }
  },
- "updated": "2026-11-29T14:07:00Z",
+ "updated": "2026-11-29T23:05:11Z",
  "version": 1
 }
