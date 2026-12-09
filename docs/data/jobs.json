@@ -1011,6 +1011,20 @@
    "url": "https://www.naukri.com/job-listings-core-java-with-selenium-developer-3i-infotech-thane-navi-mumbai-mumbai-all-areas-3-to-7-years-261126025843",
    "workplace": "Work From Office"
   },
+  "3i-infotech:8315b98f043c": {
+   "company": "3i Infotech",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr Java Backend Developer",
+   "url": "https://3icareers.peoplestrong.com/portal/job/detail/3I_SJBD_1933186",
+   "workplace": "Work From Office"
+  },
   "3i-infotech:abae721593f6": {
    "comp": "₹5L - ₹10L / yr",
    "company": "3i Infotech",
@@ -2796,6 +2810,20 @@
    "url": "https://www.naukri.com/job-listings-r-d-senior-software-engineer-abb-india-limited-hyderabad-5-to-8-years-041226027752",
    "workplace": "Work From Office"
   },
+  "abb:ed488e13ef26": {
+   "company": "ABB",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "R&D Senior Software Engineer",
+   "url": "https://www.naukri.com/job-listings-r-d-senior-software-engineer-abb-india-limited-bengaluru-8-to-12-years-091226050149",
+   "workplace": "Work From Office"
+  },
   "abbott:2ff20515c1ef": {
    "company": "Abbott",
    "employment_type": "Full-time",
@@ -4031,6 +4059,21 @@
    "tier": "mid",
    "title": "Engineer II - Software Development (H)",
    "url": "https://www.linkedin.com/jobs/view/4480513050"
+  },
+  "accendra-health:1abd4adb0183": {
+   "company": "Accendra Health",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://accendra.wd504.myworkdayjobs.com/AccendraCareers/job/3610-Accendra-India/Senior-Software-Engineer_REQ_26_70109",
+   "workplace": "Remote"
   },
   "accendra-health:315fbb184ddc": {
    "company": "Accendra Health",
@@ -37457,6 +37500,35 @@
    "title": "Java Backend Engineer (Hospital Management Systems)",
    "url": "https://www.linkedin.com/jobs/view/4481111176"
   },
+  "ai-spins-inc:8e886b5a1cf6": {
+   "comp": "₹7L - ₹17L / yr",
+   "company": "AI SPINS INC",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Azure integration developer",
+   "url": "https://in.indeed.com/viewjob?jk=18def8baea152c5e"
+  },
+  "ai-spins-inc:f2251631b731": {
+   "comp": "₹7L - ₹17L / yr",
+   "company": "AI SPINS INC",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Azure APIM Developer",
+   "url": "https://in.indeed.com/viewjob?jk=a13f3c894c0b70f2"
+  },
   "aifise:9532f6bfeeab": {
    "company": "AIFISE",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4484433483",
@@ -40654,6 +40726,7 @@
    "workplace": "Hybrid"
   },
   "allegis-group:322413722af9": {
+   "comp": "₹5L - ₹10L / yr",
    "company": "Allegis Group",
    "first_seen": "2026-10-22",
    "location": "Bengaluru, India",
@@ -49565,6 +49638,42 @@
    "url": "https://www.amazon.jobs/en/jobs/10584602/software-development-engineer-ww-returns-and-recommerce",
    "yoe": 2
   },
+  "amazon:da38a7608aab": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, Telangana, IND",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security fix time by 75% and led the development of a Spring Boot microservice that reduced manual task handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot backend systems",
+     "Architected AI-driven remediation workflows and OAuth 2.0 middleware",
+     "Proven track record of end-to-end feature delivery and system design"
+    ],
+    "score": 90,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10624127/software-development-engineer",
+   "yoe": 2
+  },
   "amazon:dbc931c6b9f3": {
    "company": "Amazon",
    "department": "Software Development",
@@ -53927,6 +54036,19 @@
    "url": "https://www.naukri.com/job-listings-senior-software-engineer-appian-chennai-6-to-11-years-300826005342",
    "workplace": "Work From Office"
   },
+  "appian:9eb695583074": {
+   "company": "Appian",
+   "first_seen": "2026-12-09",
+   "location": "TN, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://grnh.se/9cylr1ic1us"
+  },
   "apple:0325ea7d9485": {
    "company": "Apple",
    "employment_type": "Full-time",
@@ -56485,6 +56607,45 @@
    "tier": "senior",
    "title": "Senior Technical Consultant-Java",
    "url": "https://www.linkedin.com/jobs/view/4454124336"
+  },
+  "arillus-labs:a84bd1e0b9ce": {
+   "company": "Arillus Labs",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4499347987",
+   "first_seen": "2026-12-09",
+   "location": "Thiruvananthapuram, Kerala, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "TypeScript",
+     "Node.js",
+     "NestJS"
+    ],
+    "keywords": [
+     "MySQL",
+     "PostgreSQL",
+     "OAuth 2.0",
+     "RBAC",
+     "Microservices"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and engineered a custom OAuth 2.0 middleware API that secured access to 10+ services.",
+    "reasons": [
+     "Java-focused backend experience",
+     "OAuth 2.0 and RBAC implementation",
+     "Microservices architecture expertise"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4499347987"
   },
   "arintra:5251ac6d7290": {
    "company": "Arintra",
@@ -62894,6 +63055,20 @@
    "tier": "mid",
    "title": "Backend Developer",
    "url": "https://in.indeed.com/viewjob?jk=042ab09ee577f8dc"
+  },
+  "avature:60299efe7392": {
+   "company": "Avature",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer - Java Development",
+   "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=11453&source=Indeed"
   },
   "avaya-india:d43e5417df3b": {
    "comp": "₹35L - ₹65L / yr",
@@ -69668,6 +69843,41 @@
    "url": "https://www.naukri.com/job-listings-java-developer-bct-consulting-bengaluru-4-to-9-years-241126012893",
    "workplace": "Work From Office"
   },
+  "bct-consulting:8c6d206e7255": {
+   "comp": "₹5L - ₹14L / yr",
+   "company": "Bct Consulting",
+   "first_seen": "2026-12-09",
+   "location": "Chennai, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Enterprise-scale backend systems"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-bct-consulting-chennai-5-to-10-years-091226058826",
+   "workplace": "Hybrid"
+  },
   "bct-consulting:a9aee70079f4": {
    "company": "Bct Consulting",
    "first_seen": "2026-11-09",
@@ -70707,6 +70917,19 @@
    "title": "Backend Team Lead – Java & Python (Saleor and Macula)",
    "url": "https://www.linkedin.com/jobs/view/4489531816"
   },
+  "bharti-airtel-limited:6a0b58ac0603": {
+   "company": "Bharti Airtel Limited",
+   "first_seen": "2026-12-09",
+   "location": "HR, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer - BE",
+   "url": "https://airtel.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6a5f3d5ca55b0"
+  },
   "bhash-software-labs:9218a5049fe4": {
    "comp": "₹4L - ₹6L / yr",
    "company": "Bhash Software Labs",
@@ -71358,6 +71581,20 @@
    "title": "Backend Engineer E3 - Ecosystem",
    "url": "https://www.linkedin.com/jobs/view/4478866615"
   },
+  "bits-in-glass:8a917c8f061c": {
+   "company": "Bits In Glass",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Camunda Developer",
+   "url": "https://bitsinglassca.bamboohr.com/careers/551?source=indeed&src=indeed&postedDate=2026-12-09"
+  },
   "bitsilica:0b8e94e6515f": {
    "company": "Bitsilica",
    "first_seen": "2026-10-15",
@@ -71723,6 +71960,20 @@
    "tier": "mid",
    "title": "Fullstack Engineer",
    "url": "https://www.naukri.com/job-listings-fullstack-engineer-black-and-white-business-solutions-bengaluru-6-to-11-years-141126009936",
+   "workplace": "Hybrid"
+  },
+  "black-and-white-business-solutions:cc58f21f110c": {
+   "company": "Black And White Business Solutions",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-black-and-white-business-solutions-pune-8-to-13-years-091226052540",
    "workplace": "Hybrid"
   },
   "black-duck:6e72b13959d1": {
@@ -74006,6 +74257,20 @@
    "tier": "senior",
    "title": "Senior Backend Engineer (Java/Python, AWS Serverless) - Messaging service",
    "url": "https://careers-bmwtechworks.peoplestrong.com/api/cp/rest/altone/cp/job/1840183/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true"
+  },
+  "bmw-techworks-india:30758c3a8db4": {
+   "company": "BMW Techworks India",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "MLOps Platform Engineer",
+   "url": "https://www.naukri.com/job-listings-mlops-platform-engineer-bmw-techworks-india-pune-3-to-8-years-091226043921",
+   "workplace": "Work From Office"
   },
   "bmw-techworks-india:398cb795c5c5": {
    "company": "BMW Techworks India",
@@ -87780,6 +88045,21 @@
    "title": "Senior Backend Engineer",
    "url": "https://www.linkedin.com/jobs/view/4485453348"
   },
+  "centre-data-for-public-good:83bffd801b35": {
+   "comp": "₹9L - ₹11L / yr",
+   "company": "Centre Data For Public Good",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "RJ, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer II",
+   "url": "https://in.indeed.com/viewjob?jk=90d2a3320a816e2e"
+  },
   "centre-for-good-governance-hyderabad:486dfefe1053": {
    "company": "Centre for Good Governance, Hyderabad",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4489975907",
@@ -88203,6 +88483,41 @@
    "tier": "senior",
    "title": "Senior Java backend Devloper",
    "url": "https://www.linkedin.com/jobs/view/4477877064"
+  },
+  "cgi:0907ded0bc63": {
+   "company": "CGI",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4500421638",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, Telangana, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "REST API",
+     "Spring Data JPA"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I have 6+ years of experience architecting enterprise-scale backend systems, including designing a delegation microservice in Spring Boot that reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience in Java backend development",
+     "Extensive background in Spring Boot and Microservices architecture",
+     "Proven track record of designing and maintaining RESTful APIs"
+    ],
+    "score": 95,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Developer - Java Backend Developer with API",
+   "url": "https://www.linkedin.com/jobs/view/4500421638"
   },
   "cgi:0cfed863d3ff": {
    "comp": "₹12L - ₹22L / yr",
@@ -89632,6 +89947,41 @@
    "title": "Senior Software Engineer- Java React Developer",
    "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J0926-2593&BRID=1337660&sbdid=936"
   },
+  "cgi:9d603204e8c0": {
+   "comp": "₹12L - ₹22L / yr",
+   "company": "CGI",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend development",
+     "AWS cloud infrastructure experience"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer with AWS",
+   "url": "https://www.naukri.com/job-listings-java-developer-with-aws-cgi-hyderabad-7-to-12-years-091226058821",
+   "workplace": "Hybrid"
+  },
   "cgi:9df423653f5d": {
    "company": "CGI",
    "employment_type": "Full-time",
@@ -90318,6 +90668,20 @@
    "tier": "mid",
    "title": "Java Full Stack Developer with AWS",
    "url": "https://www.linkedin.com/jobs/view/4480506307",
+   "workplace": "Work From Office"
+  },
+  "cgi:ea5899e1fa0d": {
+   "company": "CGI",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Hiring For SAS / Altair Developer at CGI!",
+   "url": "https://www.naukri.com/job-listings-hiring-for-sas-altair-developer-at-cgi-cgi-hyderabad-chennai-bengaluru-7-to-12-years-091226054312",
    "workplace": "Work From Office"
   },
   "cgi:f5dad18fd4c1": {
@@ -92129,6 +92493,20 @@
    "title": "Fullstack Developer - Java + React",
    "url": "https://www.naukri.com/job-listings-fullstack-developer-java-react-ciklum-pune-chennai-bengaluru-6-to-9-years-261026007562",
    "workplace": "Work From Office"
+  },
+  "ciklum:ce4c2bdecead": {
+   "company": "Ciklum",
+   "first_seen": "2026-12-09",
+   "location": "Pune, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Fullstack Developer with AWS",
+   "url": "https://www.naukri.com/job-listings-fullstack-developer-with-aws-ciklum-pune-chennai-bengaluru-7-to-12-years-091226055633",
+   "workplace": "Hybrid"
   },
   "ciklum:e6cb5cda0938": {
    "company": "Ciklum",
@@ -96917,6 +97295,20 @@
    "tier": "mid",
    "title": "Java Spring boot Developer",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Java-Spring-boot-Developer_26992887"
+  },
+  "citi:1805f0c06850": {
+   "company": "Citi",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Java Lead Developer",
+   "url": "https://jobs.citi.com/job/pune/java-lead-developer/287/104374110512"
   },
   "citi:189d1a9c8839": {
    "company": "Citi",
@@ -105035,6 +105427,21 @@
    "title": "Full Stack Engineer (React.js + Spring Boot / Kotlin)",
    "url": "https://clannstaffing.hiresome.ai/apply_form/full-stack-engineer-react-js-spring-boot-kotlin--6b0e632e7b2c2abde4ea6891"
   },
+  "clann-staffing:c2118233b1b4": {
+   "comp": "₹23L - ₹23L / yr",
+   "company": "Clann Staffing",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "TN, India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full Stack Developer",
+   "url": "https://clannstaffing.hiresome.ai/apply_form/full-stack-developer--6b194ff47b2c2abde4f17c12"
+  },
   "clann-staffing:c6f8e440f624": {
    "company": "Clann Staffing",
    "employment_type": "Full-time",
@@ -109055,6 +109462,44 @@
    "title": "Confluent Kafka & Apache Flink Developer | Noida | Onsite | 8+ YOE | Contract: 12 Months | Immediate Joiner",
    "url": "https://www.linkedin.com/jobs/view/4482625104"
   },
+  "codians-ai:3457dab9706e": {
+   "company": "Codians.ai",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4499346479",
+   "first_seen": "2026-12-09",
+   "location": "Gurugram, Haryana, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Spring Cloud",
+     "NoSQL databases"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Hibernate",
+     "Microservices",
+     "MySQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through request restructuring and Redis caching.",
+    "reasons": [
+     "6+ years of experience with Java and Spring Boot",
+     "Architected and delivered enterprise-scale microservices",
+     "Proven performance tuning with Redis caching and JVM optimization"
+    ],
+    "score": 95,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer | 3+ YOE | Gurugram | Immediate Joiner | Onsite-Full Time",
+   "url": "https://www.linkedin.com/jobs/view/4499346479"
+  },
   "codians-ai:a3293e43b464": {
    "company": "Codians.ai",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4489592694",
@@ -109492,6 +109937,20 @@
    "tier": "mid",
    "title": "Java Full Stack Developer",
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-coforge-hyderabad-5-to-7-years-161026026850",
+   "workplace": "Work From Office"
+  },
+  "coforge:5e5393afa1ac": {
+   "company": "Coforge",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Hiring Java Developer/ Lead",
+   "url": "https://www.naukri.com/job-listings-hiring-java-developer-lead-coforge-pune-7-to-10-years-091226024867",
    "workplace": "Work From Office"
   },
   "coforge:5f52bd958c4c": {
@@ -110731,6 +111190,42 @@
    "url": "https://www.naukri.com/job-listings-cmod-developer-or-sr-developer-cognizant-chennai-1-to-2-years-241026008486",
    "workplace": "Work From Office"
   },
+  "cognizant:2fe65144960a": {
+   "company": "Cognizant",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Kafka"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture experience"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java MSB with Kafka",
+   "url": "https://www.naukri.com/job-listings-java-msb-with-kafka-cognizant-bengaluru-6-to-11-years-091226057640",
+   "workplace": "Hybrid"
+  },
   "cognizant:30c8ea39e107": {
    "company": "Cognizant",
    "first_seen": "2026-10-23",
@@ -110985,6 +111480,20 @@
    "tier": "senior",
    "title": "Sr. Software Engineer B2",
    "url": "https://www.linkedin.com/jobs/view/4463864910"
+  },
+  "cognizant:49dfe9776eac": {
+   "company": "Cognizant",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Mainfram Developer",
+   "url": "https://www.naukri.com/job-listings-mainfram-developer-cognizant-hyderabad-10-to-20-years-091226054314",
+   "workplace": "Hybrid"
   },
   "cognizant:4b78a1c05848": {
    "company": "Cognizant",
@@ -117629,6 +118138,37 @@
    "url": "https://www.naukri.com/job-listings-senior-functional-developer-crisil-mumbai-pune-gurugram-5-to-10-years-021126013824",
    "workplace": "Work From Office"
   },
+  "crisil:d06c89fcf15a": {
+   "company": "Crisil",
+   "first_seen": "2026-12-09",
+   "location": "Mumbai, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "Microservices architecture and REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Developer",
+   "url": "https://www.naukri.com/job-listings-developer-crisil-limited-mumbai-1-to-5-years-091226010209",
+   "workplace": "Work From Office"
+  },
   "criteo-deutschland:3d993697ae9c": {
    "company": "Criteo Deutschland",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4480673357",
@@ -119147,6 +119687,21 @@
    "url": "https://www.naukri.com/job-listings-senior-backend-engineer-daloopa-noida-5-to-8-years-281026004484",
    "workplace": "Hybrid"
   },
+  "damco-solutions:269523680066": {
+   "comp": "₹10L - ₹20L / yr",
+   "company": "Damco Solutions",
+   "first_seen": "2026-12-09",
+   "location": "Pune, Mumbai (All Areas), India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-damco-solutions-pune-mumbai-all-areas-5-to-9-years-091226010721",
+   "workplace": "Work From Office"
+  },
   "danfoss:33b928cff614": {
    "company": "Danfoss",
    "employment_type": "Full-time",
@@ -120070,6 +120625,20 @@
    "tier": "mid",
    "title": "Software Engineer",
    "url": "https://www.naukri.com/job-listings-software-engineer-datalake-solutions-hyderabad-2-to-3-years-170626036154",
+   "workplace": "Work From Office"
+  },
+  "datamark-bpo-services:95b8973bae1f": {
+   "company": "Datamark BPO Services",
+   "first_seen": "2026-12-09",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Technical Lead - Software Development",
+   "url": "https://www.naukri.com/job-listings-technical-lead-software-development-datamark-india-bpo-llp-chennai-5-to-7-years-091226046209",
    "workplace": "Work From Office"
   },
   "datamatics:022c06fbf380": {
@@ -121228,6 +121797,20 @@
    "title": "Senior Assocate, Specialist Full Stack developer",
    "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Skyview-SEZ/Senior-Assocate--Specialist-Full-Stack-developer_WD90452"
   },
+  "dbs-bank:d66292249cad": {
+   "company": "DBS Bank",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "TS, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Associate, Application Developer, Global Financial Markets",
+   "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Senior-Associate--Application-Developer--Global-Financial-Markets_WD91285"
+  },
   "dbs-bank:d83ba0ac481c": {
    "company": "DBS Bank",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4480352193",
@@ -122158,6 +122741,42 @@
    "title": "Senior Consultant | Backend Developer | Mumbai and Gurugram",
    "url": "https://www.naukri.com/job-listings-senior-consultant-backend-developer-mumbai-and-gurugram-deloitte-shared-services-india-gurugram-mumbai-all-areas-6-to-11-years-091126005133",
    "workplace": "Work From Office"
+  },
+  "deloitte-shared-services-india:635b9dcab96e": {
+   "company": "Deloitte Shared Services India",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST APIs",
+     "Microservices"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Architected and delivered enterprise-scale backend systems",
+     "Experience with REST APIs and Microservices"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Back End Developer",
+   "url": "https://www.naukri.com/job-listings-java-back-end-developer-deloitte-shared-services-india-bengaluru-4-to-9-years-091226026008",
+   "workplace": "Hybrid"
   },
   "deloitte-shared-services-india:691fd305714c": {
    "company": "Deloitte Shared Services India",
@@ -124857,6 +125476,21 @@
    "url": "https://app.pyjamahr.com/careers?company=deservely-technologies-pvt-ltd&job_id=424314&company_uuid=DA3851482C",
    "workplace": "Work From Office"
   },
+  "design-bytes:36ec86bb8f28": {
+   "comp": "₹4L - ₹8L / yr",
+   "company": "Design Bytes",
+   "first_seen": "2026-12-09",
+   "location": "Pune(Baner), India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Fullstack Developer",
+   "url": "https://www.naukri.com/job-listings-fullstack-developer-design-bytes-pune-2-to-3-years-091226057617",
+   "workplace": "Work From Office"
+  },
   "design-pods:a42e91b83954": {
    "company": "design-pods",
    "employment_type": "Full-time",
@@ -126019,6 +126653,20 @@
    "tier": "senior",
    "title": "Senior Full Stack Developer (NMS)",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebSite/job/Bangalore-Velankani-ISC/Senior-Full-Stack-Developer--NMS-_R0449845"
+  },
+  "deutsche-bank:d6b002a42be8": {
+   "company": "Deutsche Bank",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr Software Developer, AS",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Business-Bay/Senior-Software-Developer--AS_R0458927",
+   "workplace": "Work From Office"
   },
   "deutsche-bank:db5c62798e85": {
    "company": "Deutsche Bank",
@@ -130528,6 +131176,21 @@
    "url": "https://www.naukri.com/job-listings-senior-software-engineer-e-solutions-pune-3-to-6-years-071226021912",
    "workplace": "Work From Office"
   },
+  "e-solutions:c7633669a36f": {
+   "comp": "₹3L - ₹6.5L / yr",
+   "company": "E Solutions",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software JAVA Engineer",
+   "url": "https://www.naukri.com/job-listings-senior-software-java-engineer-e-solutions-pune-3-to-6-years-091226036771",
+   "workplace": "Work From Office"
+  },
   "e-solutions:d0119d66ac41": {
    "comp": "₹15L - ₹25L / yr",
    "company": "E Solutions",
@@ -133511,6 +134174,40 @@
    "tier": "mid",
    "title": "Software Engineer – eCommerce",
    "url": "https://career.electroluxgroup.com/global/en/job/EISAGLOBALJR72351EXTERNALENGLOBAL/Software-Engineer-eCommerce?utm_source=indeed&utm_medium=phenom-feeds"
+  },
+  "element14:ab095b750738": {
+   "company": "element14",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered a delegation microservice in Spring Boot for a BPM platform, enabling automated task reassignment and reducing manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of Java experience",
+     "Spring Boot microservices expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr Java Backend Developer",
+   "url": "https://wd1.myworkdaysite.com/en-US/recruiting/avnet/External/job/Bangalore-India/Senior-Java-Backend-Developer_JR-024224",
+   "workplace": "Work From Office"
   },
   "elementskill:a6a74ef44bfa": {
    "company": "ElementSkill",
@@ -139511,6 +140208,19 @@
    "url": "https://www.naukri.com/job-listings-hiring-for-java-reactjs-fullstack-developer-epam-systems-hyderabad-pune-bengaluru-6-to-11-years-201126015885",
    "workplace": "Work From Office"
   },
+  "epam-systems:f67e57847136": {
+   "company": "EPAM Systems",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer - Java with DS Algo and System Design",
+   "url": "https://careers.epam.com/en/vacancy/bltlgxc0eeuheml4m96_en?city=Bangalore&state=Karnataka&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta"
+  },
   "epam-systems:f76c7ff66be2": {
    "company": "Epam Systems",
    "first_seen": "2026-11-01",
@@ -141984,6 +142694,19 @@
    "tier": "lead",
    "title": "Java Technical Lead",
    "url": "https://www.linkedin.com/jobs/view/4483510905"
+  },
+  "evoluteiq:ce31fc453785": {
+   "company": "EvoluteIQ",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer – Professional Services",
+   "url": "https://evoluteiq.com/jobs/software-engineer-professional-services/"
   },
   "exalans-and-hunar-corporate-solutions:e1ffa9b4cf4c": {
    "comp": "₹20L - ₹35L / yr",
@@ -148834,6 +149557,20 @@
    "title": "Advisor, Software Development Engineering",
    "url": "https://www.linkedin.com/jobs/view/4488695154"
   },
+  "fiserv:ebbdba0e5c09": {
+   "company": "Fiserv",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "TN, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineering - Advisor I",
+   "url": "https://careers.fiserv.com/us/en/job/R-10403212"
+  },
   "fiserv:ec10c47a57f1": {
    "company": "Fiserv",
    "employment_type": "Full-time",
@@ -151990,6 +152727,20 @@
    "url": "https://www.naukri.com/job-listings-senior-java-developer-fulcrum-worldwide-software-pune-7-to-10-years-101126008589",
    "workplace": "Hybrid"
   },
+  "fulcrum-worldwide-software:75bd453b72c0": {
+   "company": "Fulcrum Worldwide Software",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-fulcrum-worldwide-software-pune-10-to-14-years-091226032927",
+   "workplace": "Work From Office"
+  },
   "fulcrum-worldwide-software:800143688d63": {
    "company": "Fulcrum Worldwide Software",
    "first_seen": "2026-10-27",
@@ -152266,6 +153017,84 @@
    "tier": "mid",
    "title": "Automation Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4496194894"
+  },
+  "fyerx-global-private-limited:94a83aefe0eb": {
+   "company": "FyerX Global Private Limited",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4499363085",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Angular",
+     "Kubernetes",
+     "Apache Kafka"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "AWS",
+     "Docker"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led a team to remediate 1,200+ security vulnerabilities, cutting average fix time by 75%.",
+    "reasons": [
+     "6+ years of experience with Java and Spring Boot",
+     "Microservices architecture for BPM platform",
+     "AWS cloud services and Docker experience"
+    ],
+    "score": 65,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-08",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Full Stack Developer – Angular / AWS",
+   "url": "https://www.linkedin.com/jobs/view/4499363085"
+  },
+  "fyerx-global-private-limited:eb2cc30d378b": {
+   "company": "FyerX Global Private Limited",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4499358337",
+   "first_seen": "2026-12-09",
+   "location": "Chennai, Tamil Nadu, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Angular",
+     "Kubernetes",
+     "Apache Kafka"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "AWS",
+     "Redis"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led a team to remediate 1,200+ security vulnerabilities, cutting average fix time by 75%.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Microservices architecture and REST API development",
+     "AWS cloud services and database optimization"
+    ],
+    "score": 65,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-08",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Full Stack Developer – Angular / AWS",
+   "url": "https://www.linkedin.com/jobs/view/4499358337"
   },
   "fyn-tune-solution:63104ad4ee26": {
    "comp": "₹5L - ₹15L / yr",
@@ -153910,6 +154739,20 @@
    "url": "https://www.naukri.com/job-listings-backend-developer-with-java-spring-boot-python-fastapi-cloud-genai-genpact-bengaluru-8-to-12-years-270826028743",
    "workplace": "Hybrid"
   },
+  "genpact:2f2dbef791f0": {
+   "company": "Genpact",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "TS, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Developer - Automation P 4A",
+   "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Developer---Automation-P-4A_JR10028286-1"
+  },
   "genpact:367990989406": {
    "company": "Genpact",
    "employment_type": "Full-time",
@@ -153960,6 +154803,20 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-genpact-noida-7-to-12-years-181126018176",
    "workplace": "Hybrid"
   },
+  "genpact:37b2bb7da4e9": {
+   "company": "Genpact",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "TS, India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr. Full stack Engineer 4B",
+   "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Full-stack-Engineer-4B_JR10040049"
+  },
   "genpact:39e6fa912145": {
    "company": "Genpact",
    "first_seen": "2026-10-27",
@@ -153987,6 +154844,20 @@
    "tier": "lead",
    "title": "Tech Lead - Application Development JAVA P 4C",
    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Tech-Lead---Application-Development-JAVA-P-4C_JR10030758"
+  },
+  "genpact:418b2a4009a2": {
+   "company": "Genpact",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Backend Engineer 4A",
+   "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Backend-Engineer-4A_JR10038108"
   },
   "genpact:4550d7c96b32": {
    "company": "Genpact",
@@ -157118,6 +157989,20 @@
    "title": "Sr Software Engineer (5-8years into Selenium,Katalon)",
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Quality-Analyst-Senior_R0075379"
   },
+  "global-payments:85335025f492": {
+   "company": "Global Payments",
+   "first_seen": "2026-12-09",
+   "location": "Pune(Yerwada), India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Oracle Developer",
+   "url": "https://www.naukri.com/job-listings-senior-oracle-developer-global-payments-pune-9-to-14-years-091226055902",
+   "workplace": "Hybrid"
+  },
   "global-payments:883869a89b83": {
    "company": "Global Payments",
    "employment_type": "Full-time",
@@ -159969,6 +160854,41 @@
    "title": "Senior Software Engineer, Google Ads Quality Infrastructure",
    "url": "https://www.google.com/about/careers/applications/jobs/results/103080084084007622-senior-software-engineer-google-ads-quality-infrastructure"
   },
+  "google:9c369554d2ca": {
+   "company": "Google",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, Karnataka, India; Hyderabad, Telangana, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Go",
+     "Opportunity-to-Cash domain experience"
+    ],
+    "keywords": [
+     "Java",
+     "Python",
+     "C++",
+     "AWS",
+     "Microservices"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security fix time by 75% and led the migration of AWS SDK v1 to v2 across 5+ repositories to ensure compliance.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Direct experience with security vulnerability remediation and IAM",
+     "Proven track record of leading technical design and cross-functional delivery"
+    ],
+    "score": 90,
+    "verdict": "strong"
+   },
+   "role": "platform",
+   "source": "google careers",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, Google Cloud Business Platform",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/105015843024184006-senior-software-engineer-google-cloud-business-platform"
+  },
   "google:9d53529207d2": {
    "company": "Google",
    "first_seen": "2026-11-04",
@@ -160799,6 +161719,49 @@
    "tier": "mid",
    "title": "Full Stack Developer (MERN & WordPress)",
    "url": "https://www.naukri.com/job-listings-full-stack-developer-mern-wordpress-grazitti-interactive-panchkula-4-to-6-years-271126026970",
+   "workplace": "Work From Office"
+  },
+  "grazitti-interactive:5a11cb400999": {
+   "comp": "₹1L - ₹6L / yr",
+   "company": "Grazitti Interactive",
+   "first_seen": "2026-12-09",
+   "location": "Panchkula, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer | WFO | Panchkula",
+   "url": "https://www.naukri.com/job-listings-java-developer-wfo-panchkula-grazitti-interactive-panchkula-1-to-3-years-091226003318",
+   "workplace": "Work From Office"
+  },
+  "grazitti-interactive:6b7f126b2525": {
+   "company": "Grazitti Interactive",
+   "first_seen": "2026-12-09",
+   "location": "Panchkula, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer",
+   "url": "https://www.naukri.com/job-listings-software-developer-grazitti-interactive-panchkula-3-to-8-years-091226007907",
+   "workplace": "Work From Office"
+  },
+  "grazitti-interactive:8e5ca79a8a86": {
+   "company": "Grazitti Interactive",
+   "first_seen": "2026-12-09",
+   "location": "Panchkula, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer- AEM",
+   "url": "https://www.naukri.com/job-listings-java-developer-aem-grazitti-interactive-panchkula-1-to-4-years-091226003079",
    "workplace": "Work From Office"
   },
   "grazitti-interactive:97fca198cfb0": {
@@ -161746,6 +162709,20 @@
    "url": "https://www.naukri.com/job-listings-fullstack-engineer-gsn-consulting-chennai-gurugram-bengaluru-12-to-20-years-181126036356",
    "workplace": "Work From Office"
   },
+  "gsr-business-services:4c598a219bc5": {
+   "company": "GSR Business Services",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-gsr-business-services-pune-5-to-10-years-091226029691",
+   "workplace": "Work From Office"
+  },
   "guhatek-consulting-services-private-limited:c1df0a796bc0": {
    "comp": "₹10.38L - ₹16.4L / yr",
    "company": "GUHATEK CONSULTING SERVICES PRIVATE LIMITED",
@@ -161855,6 +162832,21 @@
    "title": "Full Stack Engineer III",
    "url": "https://www.naukri.com/job-listings-full-stack-engineer-iii-guidewire-software-bengaluru-6-to-8-years-221026012560",
    "workplace": "Hybrid"
+  },
+  "guidewire-software:691e771fe63e": {
+   "comp": "₹32L - ₹46L / yr",
+   "company": "Guidewire Software",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://www.naukri.com/job-listings-senior-software-engineer-guidewire-software-bengaluru-9-to-13-years-091226037722",
+   "workplace": "Work From Office"
   },
   "guidewire-software:8332eab553a7": {
    "company": "Guidewire Software",
@@ -163059,6 +164051,20 @@
    "url": "https://www.naukri.com/job-listings-java-developer-happiest-minds-technologies-pune-5-to-10-years-031126022674",
    "workplace": "Hybrid"
   },
+  "happiest-minds-technologies:fbbb4127dff9": {
+   "company": "Happiest Minds Technologies",
+   "first_seen": "2026-12-09",
+   "location": "Noida, India",
+   "posted_at": "2026-12-09",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "SENIOR SOFTWARE ENGINEER - Gaming Backend & Services",
+   "url": "https://www.naukri.com/job-listings-senior-software-engineer-gaming-backend-services-happiest-minds-technologies-noida-3-to-5-years-091226056942",
+   "workplace": "Work From Office"
+  },
   "happiest-minds-technologies:feaf96ecf4e7": {
    "company": "Happiest Minds Technologies",
    "first_seen": "2026-11-19",
@@ -163580,6 +164586,21 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-hatchtra-innotech-pune-bengaluru-mumbai-all-areas-5-to-10-years-021026011549",
    "workplace": "Hybrid"
   },
+  "hca-healthcare-india:47c3380b225c": {
+   "comp": "₹30L - ₹45L / yr",
+   "company": "HCA Healthcare - India",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Consultant Software Engineer",
+   "url": "https://www.naukri.com/job-listings-consultant-software-engineer-hca-healthcare-india-hyderabad-10-to-15-years-091226055688",
+   "workplace": "Work From Office"
+  },
   "hca-healthcare-uk:0343b3dd59da": {
    "company": "HCA Healthcare Uk",
    "first_seen": "2026-12-08",
@@ -163837,6 +164858,19 @@
    "title": "Java Developer @ Chennai (Chengalpattu) @ 2nd Round FTF",
    "url": "https://www.naukri.com/job-listings-java-developer-chennai-chengalpattu-2nd-round-ftf-hcltech-chengalpattu-chennai-3-to-8-years-011226032169",
    "workplace": "Hybrid"
+  },
+  "hcltech:119c03c067d1": {
+   "company": "HCLTech",
+   "first_seen": "2026-12-09",
+   "location": "TN, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Spring Boot Technical Lead - JavaScript",
+   "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=202712&lang=en_US&jobPipeline=Indeed"
   },
   "hcltech:124f57bbf6c4": {
    "comp": "₹50,000 - ₹3L / yr",
@@ -166205,6 +167239,20 @@
    "tier": "mid",
    "title": "HCL tech Hiring For Full stack developer role",
    "url": "https://www.naukri.com/job-listings-hcl-tech-hiring-for-full-stack-developer-role-hcltech-madurai-vijayawada-4-to-9-years-271026031596",
+   "workplace": "Hybrid"
+  },
+  "hcltech:c523cbd585a4": {
+   "company": "HCLTech",
+   "first_seen": "2026-12-09",
+   "location": "Nagpur, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer - Nagpur",
+   "url": "https://www.naukri.com/job-listings-java-developer-nagpur-hcltech-nagpur-4-to-9-years-091226057218",
    "workplace": "Hybrid"
   },
   "hcltech:c6831d61ec33": {
@@ -174542,6 +175590,45 @@
    "title": "Senior Developer - Cloud Content AIE",
    "url": "https://careers-hyland.icims.com/jobs/14727/senior-developer---cloud-content-aie/job"
   },
+  "hyland:a79a396c4621": {
+   "company": "Hyland",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4497911407",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, Telangana, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Kubernetes",
+     "Graph databases",
+     "Azure"
+    ],
+    "keywords": [
+     "Java",
+     "Spring",
+     "AWS",
+     "Elasticsearch",
+     "Docker"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security fix time by 75% and led the migration of AWS SDK v1 to v2 across 5 repositories to ensure long-term compliance.",
+    "reasons": [
+     "Senior Java backend experience with Spring Boot and microservices",
+     "Proven track record in AWS cloud environments and CI/CD",
+     "Experience with Elasticsearch and performance optimization"
+    ],
+    "score": 80,
+    "verdict": "good"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Developer (Search)",
+   "url": "https://www.linkedin.com/jobs/view/4497911407"
+  },
   "hyland:ccb071718562": {
    "company": "Hyland",
    "employment_type": "Full-time",
@@ -174558,6 +175645,7 @@
   },
   "hyland:eb616223e68d": {
    "company": "Hyland",
+   "employment_type": "Full-time",
    "first_seen": "2026-12-09",
    "location": "TS, India",
    "posted_at": "2026-12-08",
@@ -177431,6 +178519,21 @@
    "url": "https://www.naukri.com/job-listings-senior-java-fullstack-developer-ifinsol-global-hyderabad-bengaluru-8-to-12-years-231126006700",
    "workplace": "Hybrid"
   },
+  "ifinsol-global:eb81f8e62ff1": {
+   "comp": "₹8L - ₹18L / yr",
+   "company": "Ifinsol Global",
+   "first_seen": "2026-12-09",
+   "location": "India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-ifinsol-global-bengaluru-5-to-8-years-091226008828",
+   "workplace": "Remote"
+  },
   "iflowtech-solutions:25fc51920de5": {
    "company": "Iflowtech Solutions",
    "first_seen": "2026-10-02",
@@ -179819,6 +180922,19 @@
    "tier": "senior",
    "title": "Senior Software Engineer, Product Development",
    "url": "https://www.linkedin.com/jobs/view/4449124117"
+  },
+  "info-edge-india-ltd:58a8185e5284": {
+   "company": "Info Edge India Ltd",
+   "first_seen": "2026-12-09",
+   "location": "UP, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://careers.infoedge.com/infoedge/jobview/senior-software-engineer-noida-2026051117001960"
   },
   "info-edge:514bcf609b54": {
    "company": "Info Edge",
@@ -182426,6 +183542,41 @@
    "url": "https://www.naukri.com/job-listings-java-spring-boot-angular-developer-hyderabad-location-infosys-hyderabad-2-to-5-years-290926041260",
    "workplace": "Work From Office"
   },
+  "infosys:352ec6a23daa": {
+   "company": "Infosys",
+   "first_seen": "2026-12-09",
+   "location": "Mohali, Chandigarh, Pune, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Kafka",
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot for a BPM platform, reducing manual handoffs by 40% and optimizing REST API latency by 300ms.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java backend systems",
+     "Spring Boot microservices"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend Developer (Kafka)_2026",
+   "url": "https://www.naukri.com/job-listings-java-backend-developer-kafka-2026-infosys-mohali-chandigarh-pune-5-to-10-years-091226057136",
+   "workplace": "Hybrid"
+  },
   "infosys:37784754e138": {
    "company": "Infosys",
    "first_seen": "2026-10-29",
@@ -183502,6 +184653,20 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-hiring-infosys-infosys-hyderabad-chennai-bengaluru-5-to-10-years-041226016887",
    "workplace": "Hybrid"
   },
+  "infosys:56af4f440c81": {
+   "company": "Infosys",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer(Angular)(6-15YRS)@Infosys",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-developer-angular-6-15yrs-infosys-infosys-hyderabad-6-to-11-years-091226046412",
+   "workplace": "Hybrid"
+  },
   "infosys:56d1b0509bdf": {
    "company": "Infosys",
    "first_seen": "2026-12-01",
@@ -184161,6 +185326,19 @@
    "title": "Java Fullstack+Angular & Cloud @ Infosys",
    "url": "https://www.naukri.com/job-listings-java-fullstack-angular-cloud-infosys-infosys-hyderabad-6-to-10-years-071226033924",
    "workplace": "Hybrid"
+  },
+  "infosys:6abca28de63f": {
+   "company": "Infosys",
+   "first_seen": "2026-12-09",
+   "location": "TS, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Angular Full stack Web Developer",
+   "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-257212-2&sourceId=4010"
   },
   "infosys:6ac08d6088da": {
    "company": "Infosys",
@@ -185573,6 +186751,19 @@
    "url": "https://www.naukri.com/job-listings-java-developer-inf-3-5-yrs-infosys-hyderabad-chennai-bengaluru-3-to-6-years-100826023702",
    "workplace": "Work From Office"
   },
+  "infosys:a21e89140c28": {
+   "company": "Infosys",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Java Full-Stack Technical Lead",
+   "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-257460&sourceId=4010"
+  },
   "infosys:a49b92946a20": {
    "company": "Infosys",
    "first_seen": "2026-10-14",
@@ -185939,6 +187130,43 @@
    "tier": "lead",
    "title": "Java Full stack Lead Consultant",
    "url": "https://www.linkedin.com/jobs/view/4471500018"
+  },
+  "infosys:b067f3a49541": {
+   "company": "Infosys",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Kafka",
+     "Message streaming"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Java backend expertise",
+     "Spring Boot microservices experience",
+     "REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend Developer (Kafka)_2026",
+   "url": "https://www.naukri.com/job-listings-java-backend-developer-kafka-2026-infosys-hyderabad-chennai-bengaluru-5-to-10-years-091226057110",
+   "workplace": "Hybrid"
   },
   "infosys:b12a749ec495": {
    "company": "Infosys",
@@ -188710,6 +189938,21 @@
    "title": "SrFullstack Developer",
    "url": "https://www.linkedin.com/jobs/view/4310842363"
   },
+  "infovision-labs:20a14e7c4911": {
+   "comp": "₹5L - ₹13L / yr",
+   "company": "Infovision Labs",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer",
+   "url": "https://www.naukri.com/job-listings-software-developer-infovision-labs-bengaluru-3-to-6-years-091226009288",
+   "workplace": "Work From Office"
+  },
   "infoya:0e5d9d683445": {
    "company": "Infoya",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4486768061",
@@ -188856,6 +190099,36 @@
    "title": "Senior Java Developer",
    "url": "https://www.linkedin.com/jobs/view/4486587515"
   },
+  "infyjob-technology-services:240d9c941be2": {
+   "comp": "₹18L - ₹22.5L / yr",
+   "company": "Infyjob Technology Services",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Walk-in || Java Full Stack Developer",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-developer-infyjob-technology-services-pune-6-to-11-years-091226039201",
+   "workplace": "Work From Office"
+  },
+  "infyjob-technology-services:3f450d26492c": {
+   "comp": "₹20L - ₹25L / yr",
+   "company": "Infyjob Technology Services",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Walk-in || Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-infyjob-technology-services-pune-6-to-11-years-091226039797",
+   "workplace": "Work From Office"
+  },
   "infynno-solutions:eb9ede2b8691": {
    "comp": "₹4L - ₹6.9L / yr",
    "company": "Infynno Solutions",
@@ -188979,6 +190252,20 @@
    "tier": "senior",
    "title": "Sr. Engineer, Software Development",
    "url": "https://ingrammicro.wd5.myworkdayjobs.com/en-US/IngramMicro/job/Mumbai-India/Sr-Engineer--Software-Development_R-117803"
+  },
+  "inito:b329fe062098": {
+   "company": "Inito",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer",
+   "url": "https://www.naukri.com/job-listings-lead-software-engineer-inito-bengaluru-6-to-9-years-091226043905",
+   "workplace": "Work From Office"
   },
   "inmar-technologies:9d12a5164de1": {
    "company": "Inmar Technologies",
@@ -190830,6 +192117,21 @@
    "title": "Senior Software Engineer- Webmethods",
    "url": "https://intactindia.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/17-Senior-Software-Engineer-Webmethods/en-GB"
   },
+  "intech-creative-services-pvt-ltd:2c0777f4c287": {
+   "comp": "₹8L - ₹18L / yr",
+   "company": "INTECH Creative Services Pvt. Ltd.",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://www.naukri.com/job-listings-software-engineer-intech-creative-services-pvt-ltd-bengaluru-4-to-7-years-091226021119",
+   "workplace": "Work From Office"
+  },
   "intech-creative-services-pvt-ltd:caf00bfe3303": {
    "comp": "₹20L - ₹22.5L / yr",
    "company": "INTECH Creative Services Pvt. Ltd.",
@@ -192538,6 +193840,20 @@
    "url": "https://www.naukri.com/job-listings-senior-java-developer-intercontinental-exchange-ice-hyderabad-8-to-12-years-031226043994",
    "workplace": "Work From Office"
   },
+  "intercontinental-exchange-ice:96ea99f7bf55": {
+   "company": "Intercontinental Exchange (ICE)",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-intercontinental-exchange-ice-pune-7-to-10-years-091226029568",
+   "workplace": "Work From Office"
+  },
   "intercontinental-exchange:a79c4b4bbbe3": {
    "company": "Intercontinental Exchange",
    "employment_type": "Full-time",
@@ -194238,6 +195554,20 @@
    "title": "Java Software Developer (Backend)",
    "url": "https://www.linkedin.com/jobs/view/4481916454"
   },
+  "irage-broking-services-llp:093429cf94a6": {
+   "company": "iRage Broking Services LLP",
+   "first_seen": "2026-12-09",
+   "location": "Mumbai, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer (Client Interaction)",
+   "url": "https://irage.in/job_descriptions.php?jd_id=66",
+   "workplace": "Work From Office"
+  },
   "iris-business-services-ltd:5b6d8dba4825": {
    "company": "IRIS Business Services Ltd",
    "first_seen": "2026-11-13",
@@ -195085,6 +196415,20 @@
    "title": "Software Developer CAD/PLM",
    "url": "https://www.naukri.com/job-listings-software-developer-cad-plm-iris-tech-sys-pune-2-to-2-years-241126009204",
    "workplace": "Work From Office"
+  },
+  "irtish-consulting-pte-ltd:d514aea4bb1b": {
+   "comp": "₹16.1L / yr",
+   "company": "IRTISH Consulting Pte Ltd",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://in.indeed.com/viewjob?jk=c0175bdcc9df0fc2"
   },
   "isa:fd4fda4d7516": {
    "company": "ISA",
@@ -196026,6 +197370,21 @@
    "url": "https://www.naukri.com/job-listings-java-developer-jags-consulting-services-chennai-chennai-1-to-3-years-211026026074",
    "workplace": "Work From Office"
   },
+  "jags-consulting-services-chennai:f1242de3e70d": {
+   "comp": "₹3L - ₹5L / yr",
+   "company": "Jags Consulting Services Chennai",
+   "first_seen": "2026-12-09",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer",
+   "url": "https://www.naukri.com/job-listings-software-developer-jags-consulting-services-chennai-chennai-0-to-0-years-091226058644",
+   "workplace": "Work From Office"
+  },
   "jaguar-solutions:4a29e0aa8a53": {
    "company": "Jaguar Solutions",
    "first_seen": "2026-10-15",
@@ -196512,6 +197871,45 @@
    "tier": "senior",
    "title": "Senior Software Development Engineer",
    "url": "https://www.linkedin.com/jobs/view/4472904406"
+  },
+  "jiostar:a02710150c9b": {
+   "company": "JioStar",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4499843668",
+   "first_seen": "2026-12-09",
+   "location": "Greater Bengaluru Area",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Golang",
+     "Server-driven UI frameworks",
+     "Orchestrator platform experience"
+    ],
+    "keywords": [
+     "AWS",
+     "Microservices",
+     "Performance tuning",
+     "REST API",
+     "Database"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I have extensive experience building high-scale backend systems, including reducing REST API latency by 28% through Redis caching and JVM tuning while supporting millions of users.",
+    "reasons": [
+     "6+ years of experience in backend development",
+     "Expertise in Java and Spring Boot microservices",
+     "Proven track record in performance tuning and latency reduction"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-08",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Development Engineer, Backend - Viewer Experience",
+   "url": "https://www.linkedin.com/jobs/view/4499843668"
   },
   "jiostar:b263e8d2e7b9": {
    "company": "JioStar",
@@ -200374,6 +201772,20 @@
    "title": "Sr Lead Software Engineer - Java, AWS, React",
    "url": "https://JPMorganChase.contacthr.com/154112390"
   },
+  "jpmorganchase:8d6b5df9139b": {
+   "company": "JPMorganChase",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "TS, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Engineer III - Java, Kafka",
+   "url": "https://JPMorganChase.contacthr.com/154472125"
+  },
   "jpmorganchase:8e9ba75318c9": {
    "company": "JPMorganChase",
    "employment_type": "Full-time",
@@ -200401,6 +201813,20 @@
    "tier": "lead",
    "title": "Lead Software Engineer - Java Low Latency",
    "url": "https://www.linkedin.com/jobs/view/4490080863"
+  },
+  "jpmorganchase:918a39779173": {
+   "company": "JPMorganChase",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer II - Java Full stack, React",
+   "url": "https://JPMorganChase.contacthr.com/154472117"
   },
   "jpmorganchase:92b27725f6ee": {
    "company": "JPMorganChase",
@@ -200584,6 +202010,45 @@
    "tier": "lead",
    "title": "Senior Lead Software Engineer - Java, Kafka, Cloud",
    "url": "https://www.linkedin.com/jobs/view/4483027561"
+  },
+  "jpmorganchase:9a8b6404ef9a": {
+   "company": "JPMorganChase",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4500252794",
+   "first_seen": "2026-12-09",
+   "location": "Mumbai, Maharashtra, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "React",
+     "Kafka",
+     "Kubernetes"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "Oracle SQL",
+     "Docker"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security fix time by 75% and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Java and Spring Boot backend expertise",
+     "Experience with microservices and REST APIs",
+     "Proven track record in enterprise-scale systems"
+    ],
+    "score": 65,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Engineer III-Full-stack Java + React",
+   "url": "https://www.linkedin.com/jobs/view/4500252794"
   },
   "jpmorganchase:9af550e7deb9": {
    "company": "JPMorganChase",
@@ -202388,6 +203853,39 @@
    "url": "https://www.naukri.com/job-listings-docusign-developer-kairos-technologies-bengaluru-6-to-10-years-211026020974",
    "workplace": "Hybrid"
   },
+  "kaivale-it-services:943effdbfdc0": {
+   "company": "Kaivale It Services",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "T24 banking software",
+     "jBASE"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot for a BPM platform, reducing manual handoffs by 40% and optimizing system performance.",
+    "reasons": [
+     "Title-based evaluation",
+     "No T24 experience",
+     "Java backend focus"
+    ],
+    "score": 40,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "T24 Developer",
+   "url": "https://www.naukri.com/job-listings-t24-developer-kaivale-it-services-bengaluru-5-to-9-years-091226049850",
+   "workplace": "Hybrid"
+  },
   "kaizen-sra-technologies:0a80d789ed5b": {
    "company": "Kaizen Sra Technologies",
    "first_seen": "2026-11-11",
@@ -203535,6 +205033,45 @@
    "tier": "mid",
    "title": "Java Full Stack Developer",
    "url": "https://in.indeed.com/viewjob?jk=2d307051c58e3c4f"
+  },
+  "karta-ai:3bc2ad82634e": {
+   "company": "Karta AI",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4499840707",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Python",
+     "Node.js",
+     "Go"
+    ],
+    "keywords": [
+     "AWS",
+     "PostgreSQL",
+     "DynamoDB",
+     "Redis",
+     "Microservices"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average fix time by 75% and led the migration of AWS SDK v1 to v2 across 5+ repositories to ensure long-term support compliance.",
+    "reasons": [
+     "6+ years of experience in backend systems",
+     "Architected AI-driven remediation workflows",
+     "Experience with AWS and microservices"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-08",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, Backend",
+   "url": "https://www.linkedin.com/jobs/view/4499840707"
   },
   "kartzhub-innovations:2c976aa545a6": {
    "company": "Kartzhub Innovations",
@@ -205013,6 +206550,20 @@
    "url": "https://www.naukri.com/job-listings-java-developer-kiya-ai-bengaluru-6-to-10-years-171126013929",
    "workplace": "Hybrid"
   },
+  "kiya-ai:616643aedcdc": {
+   "company": "Kiya.ai",
+   "first_seen": "2026-12-09",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-developer-kiya-ai-chennai-5-to-7-years-091226056089",
+   "workplace": "Hybrid"
+  },
   "kiya-ai:8ddcb2af6a70": {
    "company": "Kiya.ai",
    "first_seen": "2026-10-15",
@@ -206070,6 +207621,20 @@
    "tier": "mid",
    "title": "Software Development Engineer II / III",
    "url": "https://www.linkedin.com/jobs/view/4497616676"
+  },
+  "kotak-mahindra-bank:3606d30113fe": {
+   "company": "Kotak Mahindra Bank",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://www.naukri.com/job-listings-software-engineer-kotak-mahindra-bank-bengaluru-3-to-7-years-091226042658",
+   "workplace": "Work From Office"
   },
   "kotak-mahindra-bank:b02ddbcc5216": {
    "company": "Kotak Mahindra Bank",
@@ -211232,6 +212797,20 @@
    "url": "https://www.naukri.com/job-listings-java-developer-lorven-technologies-hyderabad-9-to-12-years-111126029932",
    "workplace": "Work From Office"
   },
+  "lowe-s-home-improvement:01571d0f3942": {
+   "company": "Lowe's Home Improvement",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://talent.lowes.com/in/en/job/JR-02706147"
+  },
   "lowe-s-home-improvement:104b4a353cbf": {
    "company": "Lowe's Home Improvement",
    "employment_type": "Full-time",
@@ -212415,6 +213994,20 @@
    "url": "https://www.naukri.com/job-listings-senior-software-engineer-for-top-mnc-lrr-technologies-hyderabad-6-to-8-years-261126028845",
    "workplace": "Work From Office"
   },
+  "lseg-london-stock-exchange-group:0513266ed65e": {
+   "company": "LSEG (London Stock Exchange Group)",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Senior Lead Software Engineer",
+   "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-Bangalore-A-RMZ-Infinity/Senior-Lead-Software-Engineer_R0124786-1"
+  },
   "lseg-london-stock-exchange-group:1b2a35129720": {
    "company": "LSEG (London Stock Exchange Group)",
    "employment_type": "Full-time",
@@ -212428,6 +214021,20 @@
    "tier": "senior",
    "title": "Sr. Software Engineer",
    "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Sr-Software-Engineer_R0124611"
+  },
+  "lseg-london-stock-exchange-group:5b054c74745d": {
+   "company": "LSEG (London Stock Exchange Group)",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer",
+   "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Lead-Software-Engineer_R0125507"
   },
   "lseg-london-stock-exchange-group:7f367f10f05b": {
    "company": "LSEG (London Stock Exchange Group)",
@@ -213280,6 +214887,20 @@
    "tier": "senior",
    "title": "Senior Specialist - Software Engineering",
    "url": "https://www.linkedin.com/jobs/view/4478250348"
+  },
+  "ltm:427c28b255c6": {
+   "company": "LTM",
+   "first_seen": "2026-12-09",
+   "location": "Pune, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "LTM - Hiring - Java Full Stack (Java with React)",
+   "url": "https://www.naukri.com/job-listings-ltm-hiring-java-full-stack-java-with-react-ltm-pune-chennai-bengaluru-6-to-11-years-091226046332",
+   "workplace": "Work From Office"
   },
   "ltm:4cfe37a5e05f": {
    "company": "LTM",
@@ -221551,6 +223172,68 @@
    "url": "https://www.comeet.com/jobs/matrix-ifs/19.00F/java-backend-developer/EF.57F?coref=1.11.p9B_FD14",
    "workplace": "Remote"
   },
+  "matrix-hr-technologies:2951eb0b9a62": {
+   "comp": "₹18L - ₹30L / yr",
+   "company": "Matrix Hr Technologies",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-matrix-hr-technologies-hyderabad-chennai-bengaluru-7-to-10-years-091226050286",
+   "workplace": "Hybrid"
+  },
+  "matrix-hr-technologies:90e2d442afa6": {
+   "comp": "₹15L - ₹30L / yr",
+   "company": "Matrix Hr Technologies",
+   "first_seen": "2026-12-09",
+   "location": "Pune, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-matrix-hr-technologies-pune-chennai-bengaluru-7-to-12-years-091226039107",
+   "workplace": "Hybrid"
+  },
+  "matrix-hr-technologies:d73930a5ee0c": {
+   "comp": "₹15L - ₹27.5L / yr",
+   "company": "Matrix Hr Technologies",
+   "first_seen": "2026-12-09",
+   "location": "Pune, Chennai, Bengaluru, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Enterprise-scale backend development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://www.naukri.com/job-listings-software-engineer-matrix-hr-technologies-pune-chennai-bengaluru-7-to-10-years-091226043625",
+   "workplace": "Work From Office"
+  },
   "matrix-usa:0627a764dc28": {
    "company": "Matrix USA",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4497030948",
@@ -223238,6 +224921,20 @@
    "tier": "mid",
    "title": "Full Stack Developer",
    "url": "https://www.linkedin.com/jobs/view/4486709244"
+  },
+  "metlife:3ba2550c75a9": {
+   "company": "MetLife",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "TS, India",
+   "posted_at": "2026-12-09",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Platform Engineer",
+   "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Senior-Software-Platform-Enginner/21978"
   },
   "metlife:4bc49c156644": {
    "company": "MetLife",
@@ -227715,6 +229412,43 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8178900",
    "workplace": "Work From Office"
   },
+  "mongodb:d39bc144b2b4": {
+   "company": "MongoDB",
+   "detail_url": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs/8415284",
+   "first_seen": "2026-12-09",
+   "location": "Gurugram",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Go",
+     "C#"
+    ],
+    "keywords": [
+     "Java",
+     "AWS",
+     "Microservices",
+     "Distributed systems",
+     "Backend"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "6+ years of experience in backend systems",
+     "Extensive Java and AWS expertise",
+     "Proven track record leading complex feature launches"
+    ],
+    "score": 85,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Engineer 3",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284"
+  },
   "mongodb:f116b874d975": {
    "company": "MongoDB",
    "detail_url": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs/8358101",
@@ -229131,6 +230865,21 @@
    "tier": "lead",
    "title": "Lead Full Stack Developer",
    "url": "https://in.indeed.com/viewjob?jk=affbcf80965fd849"
+  },
+  "mpc-solution:5ff1c7d9b5a8": {
+   "comp": "₹50,000 - ₹70,000 / yr",
+   "company": "MPC Solution",
+   "first_seen": "2026-12-09",
+   "location": "Pune, Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Walk-in || Software Engineer and Developer Programmer",
+   "url": "https://www.naukri.com/job-listings-software-engineer-and-developer-programmer-mpc-solution-pune-bengaluru-0-to-5-years-091226030038",
+   "workplace": "Work From Office"
   },
   "mpeoples-business-solutions-private-limited:f8a562285dfc": {
    "comp": "₹15,000 / month",
@@ -232502,6 +234251,20 @@
    "url": "https://www.naukri.com/job-listings-software-developer-natcare-solutions-hyderabad-0-to-1-years-211126015148",
    "workplace": "Work From Office"
   },
+  "national-institute-for-smart-government:936d7b73ec90": {
+   "comp": "₹10L - ₹17.7L / yr",
+   "company": "National Institute for Smart Government",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Backend Developer",
+   "url": "https://saral.nisg.org/job-description?token=42768fd80c721434dbf22a32"
+  },
   "national-payments-corporation-of-india-npci:1623dbbf1e52": {
    "company": "National Payments Corporation of India (NPCI)",
    "first_seen": "2026-11-02",
@@ -233578,6 +235341,21 @@
    "tier": "mid",
    "title": "Java Developer",
    "url": "https://www.naukri.com/job-listings-java-developer-naukri-assist-chennai-5-to-8-years-271026018059",
+   "workplace": "Work From Office"
+  },
+  "naukri-assist:824dd341a215": {
+   "comp": "₹15L - ₹18L / yr",
+   "company": "Naukri Assist",
+   "first_seen": "2026-12-09",
+   "location": "Noida, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr Java Developer",
+   "url": "https://www.naukri.com/job-listings-sr-java-developer-naukri-assist-noida-6-to-9-years-091226025263",
    "workplace": "Work From Office"
   },
   "naukri-assist:94b9cf46ce8a": {
@@ -234818,6 +236596,21 @@
    "title": "Senior Software Engineer - Java Dev / Angular Ionic Dev",
    "url": "https://www.linkedin.com/jobs/view/4492130898"
   },
+  "neelanadhi:1c0f11f33570": {
+   "comp": "₹9L - ₹11L / yr",
+   "company": "Neelanadhi",
+   "first_seen": "2026-12-09",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://www.naukri.com/job-listings-senior-software-engineer-neelanadhi-chennai-4-to-6-years-091226055634",
+   "workplace": "Hybrid"
+  },
   "neemtree-internet:bddca7eb8d58": {
    "comp": "₹18L - ₹30L / yr",
    "company": "Neemtree Internet",
@@ -235115,6 +236908,43 @@
    "tier": "mid",
    "title": "Java Full Stack Engineer",
    "url": "https://www.linkedin.com/jobs/view/4478286703"
+  },
+  "neoquant-solutions:8ce6a209a310": {
+   "company": "Neoquant Solutions",
+   "first_seen": "2026-12-09",
+   "location": "Mumbai, Thane, Navi Mumbai, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience in Java backend development",
+     "Expertise in Spring Boot and Microservices architecture",
+     "Proven track record in REST API design and database optimization"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend developer",
+   "url": "https://www.naukri.com/job-listings-java-backend-developer-neoquant-solutions-mumbai-thane-navi-mumbai-5-to-10-years-110926916197",
+   "workplace": "Work From Office"
   },
   "neorecruit:25990a16cdba": {
    "company": "NeoRecruit",
@@ -235768,6 +237598,20 @@
    "url": "https://www.naukri.com/job-listings-java-net-connect-chennai-6-to-9-years-071226005921",
    "workplace": "Work From Office"
   },
+  "net-connect:36c46069f102": {
+   "company": "Net Connect",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Agentforce Developer",
+   "url": "https://www.naukri.com/job-listings-agentforce-developer-net-connect-bengaluru-6-to-9-years-091226052339",
+   "workplace": "Work From Office"
+  },
   "net-connect:374b7470526b": {
    "comp": "₹5L - ₹15L / yr",
    "company": "Net Connect",
@@ -235965,6 +237809,20 @@
    "tier": "mid",
    "title": "Java Full Stack Developer",
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-net-connect-chennai-2-to-6-years-071026020745",
+   "workplace": "Work From Office"
+  },
+  "net-connect:5c124ca38e52": {
+   "company": "Net Connect",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java & Web Applications Developer",
+   "url": "https://www.naukri.com/job-listings-senior-java-web-applications-developer-net-connect-bengaluru-0-to-0-years-091226052469",
    "workplace": "Work From Office"
   },
   "net-connect:6e7632cdee4d": {
@@ -239017,6 +240875,44 @@
    "tier": "mid",
    "title": "Professional Services Engineer, Actimize(PL/SQL Developer, BFSI)",
    "url": "https://boards.eu.greenhouse.io/nice/jobs/5012008101?gh_jid=5012008101"
+  },
+  "nice:457916471914": {
+   "company": "NiCE",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4497963060",
+   "first_seen": "2026-12-09",
+   "location": "Pune City, Maharashtra, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Frontend development",
+     "Kubernetes"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "AWS",
+     "Docker"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a no-fix vulnerability support feature for a security console that directly enabled a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Spring Boot microservices for a BPM platform",
+     "AWS cloud services including S3, Lambda, and DynamoDB"
+    ],
+    "score": 90,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, Actimize (Java, AWS)",
+   "url": "https://www.linkedin.com/jobs/view/4497963060"
   },
   "nice:80176312fb66": {
    "company": "NiCE",
@@ -244094,6 +245990,21 @@
    "title": "Java developer (Fraud domain)",
    "url": "https://www.linkedin.com/jobs/view/4461194347"
   },
+  "northridge-partners:d5f8bd8db8ef": {
+   "comp": "₹5L - ₹18L / yr",
+   "company": "Northridge Partners",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-08",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer",
+   "url": "https://in.indeed.com/viewjob?jk=7666d6a043885fde"
+  },
   "norwin-technologies:1aa57afb2f0b": {
    "company": "Norwin Technologies",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4484325467",
@@ -246677,6 +248588,21 @@
    "url": "https://www.naukri.com/job-listings-java-developer-nxtwave-disruptive-technologies-hyderabad-chennai-bengaluru-0-to-1-years-181126015436",
    "workplace": "Work From Office"
   },
+  "nxtwave-disruptive-technologies:276f23e2ec67": {
+   "comp": "₹5L - ₹8L / yr",
+   "company": "Nxtwave Disruptive Technologies",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Instructor",
+   "url": "https://www.naukri.com/job-listings-software-development-instructor-nxtwave-disruptive-technologies-bengaluru-0-to-5-years-091226046712",
+   "workplace": "Work From Office"
+  },
   "nxtwave-disruptive-technologies:5145aa541dc1": {
    "comp": "₹4.5L - ₹6L / yr",
    "company": "Nxtwave Disruptive Technologies",
@@ -247240,6 +249166,44 @@
    "url": "https://www.okta.com/company/careers/opportunity/8239278?gh_jid=8239278",
    "workplace": "Work From Office"
   },
+  "okta:1702dc60da49": {
+   "company": "Okta",
+   "detail_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs/8443723",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "FIDO2/WebAuthn",
+     "SAML",
+     "OIDC"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "AWS",
+     "REST API",
+     "OAuth"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a custom OAuth 2.0 middleware for Tibco AMX BPM and led the remediation of 1,200+ security vulnerabilities, directly enabling a $10M ARR renewal at my previous organization.",
+    "reasons": [
+     "6+ years of experience with Java and Spring Boot",
+     "Expertise in building REST APIs and microservices",
+     "Direct experience engineering OAuth 2.0 middleware and security integrations"
+    ],
+    "score": 95,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer - Authentication",
+   "url": "https://www.okta.com/company/careers/opportunity/8443723?gh_jid=8443723"
+  },
   "okta:2a1fd668d521": {
    "company": "Okta",
    "detail_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs/8305423",
@@ -247791,6 +249755,19 @@
    "title": "Senior Software Engineer - Java",
    "url": "https://www.linkedin.com/jobs/view/4480012430"
   },
+  "okta:be64611099eb": {
+   "company": "Okta",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer - Authentication",
+   "url": "https://grnh.se/nkpwq30a1us"
+  },
   "okta:c2fc17d3ab0f": {
    "company": "Okta",
    "detail_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs/8056119",
@@ -248163,6 +250140,20 @@
    "title": "Fullstack Developer",
    "url": "https://www.naukri.com/job-listings-fullstack-developer-om-sai-global-hr-services-navi-mumbai-gurugram-3-to-8-years-101126014337",
    "workplace": "Work From Office"
+  },
+  "om-tat-sat-solutions:433153dc5a3a": {
+   "company": "Om Tat Sat Solutions",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer Nokia NSP and Network Automation",
+   "url": "https://www.naukri.com/job-listings-software-developer-nokia-nsp-and-network-automation-om-tat-sat-solutions-bengaluru-5-to-8-years-091226011849",
+   "workplace": "Hybrid"
   },
   "omegahires:128c77525382": {
    "company": "OmegaHires",
@@ -253446,6 +255437,20 @@
    "title": "Senior Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4489576891"
   },
+  "oracle:8ce7440cabdc": {
+   "company": "Oracle",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "TS, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack developer-NetSuite",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353126"
+  },
   "oracle:8f4e31a082c3": {
    "company": "Oracle",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4481406205",
@@ -253948,6 +255953,21 @@
    "title": "Senior Software Engineer",
    "url": "https://orange.jobs/gb/en/job/ICM-589427",
    "workplace": "Remote"
+  },
+  "orangedatatech:a8d98156548b": {
+   "comp": "₹8L - ₹12L / yr",
+   "company": "Orangedatatech",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "MP, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer",
+   "url": "https://in.indeed.com/viewjob?jk=507fababd8e2823c"
   },
   "orangemantra:081f6c690940": {
    "company": "OrangeMantra",
@@ -254462,6 +256482,21 @@
    "tier": "mid",
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4489709846"
+  },
+  "orenda-financial-services-pvt-ltd:1e1a0ef1e12e": {
+   "comp": "₹11L - ₹20L / yr",
+   "company": "Orenda Financial Services Pvt. Ltd.",
+   "first_seen": "2026-12-09",
+   "location": "Ahmedabad(Thaltej), India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer",
+   "url": "https://www.naukri.com/job-listings-lead-software-engineer-orenda-financial-services-pvt-ltd-ahmedabad-3-to-8-years-091226046438",
+   "workplace": "Work From Office"
   },
   "orient-exchange-and-financial-services:65c0fda4b146": {
    "company": "Orient Exchange And Financial Services",
@@ -255899,6 +257934,20 @@
    "tier": "senior",
    "title": "Senior Software Engineer",
    "url": "https://zimyo.work/recruit/career/details/Mjc2Njg%3D/NTcyNw%3D%3D?UTM_SOURCE=Indeed"
+  },
+  "patil-biotech:3ec3ab63abfd": {
+   "company": "Patil Biotech",
+   "first_seen": "2026-12-09",
+   "location": "Jalgaon, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Developer",
+   "url": "https://patilbiotech.com/pages/careers",
+   "workplace": "Work From Office"
   },
   "patna-labs:94b8bc88a6e4": {
    "comp": "₹50L / yr",
@@ -266831,6 +268880,21 @@
    "title": "Java Full Stack Developer",
    "url": "https://in.indeed.com/viewjob?jk=7066d65e7e555346"
   },
+  "profenaa-technologies-pvt-ltd:d0bdf5f61fd5": {
+   "comp": "₹12,000 / month",
+   "company": "PROFENAA TECHNOLOGIES PVT.LTD",
+   "employment_type": "Parttime, Fulltime, Contract",
+   "first_seen": "2026-12-09",
+   "location": "TN, India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full Stack Developer",
+   "url": "https://in.indeed.com/viewjob?jk=b6e30c3253c5c20c"
+  },
   "profound-me:884bb07743c1": {
    "company": "profound.me",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4483877456",
@@ -267430,6 +269494,19 @@
    "url": "https://www.naukri.com/job-listings-product-engineering-java-protectt-ai-labs-chennai-3-to-7-years-081226054694",
    "workplace": "Work From Office"
   },
+  "protectt-ai:4d0d2014714b": {
+   "company": "Protectt.ai",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Solution Engineer | 3+ Years",
+   "url": "https://www.protectt.ai/careers"
+  },
   "protegrity:30d653435188": {
    "company": "Protegrity",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4490790727",
@@ -267916,6 +269993,59 @@
    "tier": "mid",
    "title": "Software Developer",
    "url": "https://in.indeed.com/viewjob?jk=961d518e3405dbd9"
+  },
+  "psych-x86-technologies:5fc9baecd51e": {
+   "company": "Psych X86 Technologies",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4499082129",
+   "first_seen": "2026-12-09",
+   "location": "Navi Mumbai, Maharashtra, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Python",
+     "FastAPI/Flask/Django",
+     "Apache Kafka"
+    ],
+    "keywords": [
+     "PostgreSQL",
+     "MySQL",
+     "REST API",
+     "Docker",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through request restructuring and Redis caching.",
+    "reasons": [
+     "Primary language is Java",
+     "No professional Python web framework experience",
+     "No production Apache Kafka experience"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer | Lv IV",
+   "url": "https://www.linkedin.com/jobs/view/4499082129"
+  },
+  "psych-x86-technologies:f1eb6c375f3f": {
+   "company": "Psych X86 Technologies",
+   "first_seen": "2026-12-09",
+   "location": "Kolkata, Mumbai, Navi Mumbai, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer | Lv IV",
+   "url": "https://psychx86.com/careers/details/PSY-BE-1002",
+   "workplace": "Work From Office"
   },
   "ptc:00c7d35ff313": {
    "company": "PTC",
@@ -274251,6 +276381,57 @@
    "url": "https://www.naukri.com/job-listings-full-stack-engineer-qvanto-ai-chennai-3-to-5-years-011126003394",
    "workplace": "Hybrid"
   },
+  "qzensys-solutions:5fa4c2e81a53": {
+   "company": "Qzensys Solutions",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4497930254",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Kubernetes"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "REST API",
+     "Docker"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led a team to remediate 1,200+ security vulnerabilities, cutting average fix time by ~75%.",
+    "reasons": [
+     "6+ years of experience with Java and Spring Boot",
+     "Extensive background in microservices and REST API development",
+     "Proven track record of remediating security vulnerabilities and optimizing system performance"
+    ],
+    "score": 90,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend Developer - Spring Boot | Exp - 4-6 years | Bangalore |  Onsite | Full Time",
+   "url": "https://www.linkedin.com/jobs/view/4497930254"
+  },
+  "r-systems-international:262beb7b49dd": {
+   "company": "R Systems International",
+   "first_seen": "2026-12-09",
+   "location": "Noida(Noida Extension), India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer- Incident Management Immediate Joiner",
+   "url": "https://www.naukri.com/job-listings-senior-software-engineer-incident-management-immediate-joiner-r-systems-international-noida-4-to-7-years-091226047365",
+   "workplace": "Hybrid"
+  },
   "r-systems:9463d5d9b56e": {
    "company": "R Systems",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4336955994",
@@ -274306,6 +276487,20 @@
    "title": "Senior Software Engineer",
    "url": "https://www.naukri.com/job-listings-senior-software-engineer-r1-rcm-noida-hyderabad-10-to-16-years-171126033095",
    "workplace": "Hybrid"
+  },
+  "r1-rcm:d1201ff882c5": {
+   "company": "R1 RCM",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "UP, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "IN-Senior Software Engineer",
+   "url": "https://r1rcm.wd1.myworkdayjobs.com/en-US/R1RCM/job/Noida-India/IN-Senior-Software-Engineer_R260000008542"
   },
   "r3-consultant:8147dcab7ca7": {
    "company": "r3 Consultant",
@@ -274480,6 +276675,45 @@
    "tier": "lead",
    "title": "Senior/Lead Java Fullstack Engineer",
    "url": "https://www.linkedin.com/jobs/view/4474260349"
+  },
+  "radancy:64b3d778a620": {
+   "company": "Radancy",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4499809583",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "C#",
+     "ASP.NET Core",
+     ".NET"
+    ],
+    "keywords": [
+     "REST API",
+     "PostgreSQL",
+     "AWS",
+     "Docker",
+     "OAuth 2.0"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I have successfully architected and shipped high-scale backend services, including a delegation microservice that reduced manual handoffs by 40% and an AI-driven workflow that cut fix times by 75%.",
+    "reasons": [
+     "Primary language Java",
+     "No professional C# experience",
+     "No professional .NET experience"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-08",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4499809583"
   },
   "radancy:937565e2d5c0": {
    "company": "Radancy",
@@ -274711,6 +276945,33 @@
    "tier": "senior",
    "title": "Senior Java Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4497124215"
+  },
+  "rakuten-international:bac38e7c76fe": {
+   "company": "Rakuten International",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Technical Lead - Backend",
+   "url": "https://rakuten.openings.co/rakuten/jobview/technical-lead-backend-bengaluru-karnataka-india-java-springboot-microservices-sql-nosql-mongodb-hld-lld-system-design-software-architecture-2026120914273374"
+  },
+  "rakuten:1afcab542483": {
+   "company": "Rakuten",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Technical Lead - Backend",
+   "url": "https://www.naukri.com/job-listings-technical-lead-backend-rakutenindiaenterprisepvtltd-bengaluru-6-to-10-years-091226022750",
+   "workplace": "Work From Office"
   },
   "randomtrees:b546e2a54e89": {
    "company": "RandomTrees",
@@ -278746,6 +281007,20 @@
    "url": "https://www.naukri.com/job-listings-senior-tableau-developer-ribhav-bansal-bengaluru-5-to-9-years-081226056660",
    "workplace": "Hybrid"
   },
+  "ricky-info-service:51ef74eff8a4": {
+   "comp": "₹3.84L - ₹16.5L / yr",
+   "company": "Ricky Info Service",
+   "first_seen": "2026-12-09",
+   "location": "TS, India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Full Stack Developer",
+   "url": "https://in.indeed.com/viewjob?jk=cb6e83a212664a95"
+  },
   "ridik:1daa0f41ddb3": {
    "comp": "₹15L - ₹18L / yr",
    "company": "RiDiK",
@@ -279868,6 +282143,45 @@
    "tier": "senior",
    "title": "Senior Backend Developer",
    "url": "https://www.linkedin.com/jobs/view/4494816824"
+  },
+  "rocked-research-development-private-limited:a31b7374bd9d": {
+   "company": "RockED Research & Development Private Limited",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4497421708",
+   "first_seen": "2026-12-09",
+   "location": "Greater Bengaluru Area",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Node.js",
+     "Express.js",
+     "B2C applications"
+    ],
+    "keywords": [
+     "MySQL",
+     "AWS",
+     "System design",
+     "API",
+     "Database management"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I have 6+ years of experience architecting enterprise backend systems, including a project where I reduced REST API latency by 28% through request restructuring, Redis caching, and JVM tuning.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Architected and shipped no-fix vulnerability support for the Nexpose security console",
+     "Reduced REST API latency by 300ms via request restructuring and Redis caching"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-08",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Backend Developer",
+   "url": "https://www.linkedin.com/jobs/view/4497421708"
   },
   "rocket-india:06f596844f8b": {
    "company": "Rocket India",
@@ -281087,6 +283401,20 @@
    "tier": "mid",
    "title": "Software Engineer - Cloud Native Protection",
    "url": "https://www.linkedin.com/jobs/view/4490090911"
+  },
+  "runbotagent:8a15b205e583": {
+   "company": "Runbotagent",
+   "first_seen": "2026-12-09",
+   "location": "Visakhapatnam, India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "FULL STACK DEVELPOER",
+   "url": "https://www.naukri.com/job-listings-full-stack-develpoer-runbotagent-visakhapatnam-3-to-5-years-091226053365",
+   "workplace": "Work From Office"
   },
   "runloyal-pet-software:f9ce82fae426": {
    "company": "RunLoyal: Pet Software",
@@ -282701,6 +285029,20 @@
    "title": "Senior Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4479096325"
   },
+  "sails-software-solutions:fcb4dd745492": {
+   "company": "Sails Software Solutions",
+   "first_seen": "2026-12-09",
+   "location": "Visakhapatnam, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr Software Developer",
+   "url": "https://careers.sailssoftware.com/sailssoftware/jobview/jobdetails?id=1221671",
+   "workplace": "Work From Office"
+  },
   "sainik-zone:72e532bab3ec": {
    "comp": "₹24L - ₹24L / yr",
    "company": "Sainik Zone",
@@ -284226,6 +286568,20 @@
    "tier": "mid",
    "title": "Java Spring Boot Backend Developer – Backend & Integration",
    "url": "https://in.indeed.com/viewjob?jk=53f7ab9a4cc76e55"
+  },
+  "sanjivani-edge:e62f974cb6ed": {
+   "company": "Sanjivani Edge",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-sanjivani-edge-pune-3-to-8-years-091226010797",
+   "workplace": "Hybrid"
   },
   "sanofi:f022f19140e1": {
    "company": "Sanofi",
@@ -289045,6 +291401,20 @@
    "title": "Sr Software Engineer",
    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158459419"
   },
+  "servicenow:7e7c033e41a1": {
+   "company": "ServiceNow",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "TS, India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer - Fullstack",
+   "url": "https://servicenow.avature.net/careersmarketplace/ApplicationMethods?jobId=6770&source=Indeed"
+  },
   "servicenow:86b990648bc8": {
    "company": "ServiceNow",
    "employment_type": "Full-time",
@@ -290230,6 +292600,20 @@
    "tier": "mid",
    "title": "Full Stack Developer",
    "url": "https://in.indeed.com/viewjob?jk=7056835bdc7c5004"
+  },
+  "shanti-industries:222b051a5ee9": {
+   "company": "Shanti Industries",
+   "first_seen": "2026-12-09",
+   "location": "India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer",
+   "url": "https://www.naukri.com/job-listings-software-developer-shanti-industries-gurugram-0-to-5-years-091226058031",
+   "workplace": "Remote"
   },
   "shanvi-staffing-services:8f47b4403002": {
    "comp": "₹35L - ₹65L / yr",
@@ -292313,6 +294697,36 @@
    "title": "Software Engineer; Service Observability Platform",
    "url": "https://sifive.wd1.myworkdayjobs.com/en-US/sifivecareers/job/Bengaluru-Karnataka-India/Software-Engineer--Service-Observability-Platform_R-101617"
   },
+  "sightspectrum:63b56d1df774": {
+   "comp": "₹0 - ₹6L / yr",
+   "company": "Sightspectrum",
+   "first_seen": "2026-12-09",
+   "location": "Navi Mumbai, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-sightspectrum-navi-mumbai-2-to-6-years-091226028646",
+   "workplace": "Work From Office"
+  },
+  "sightspectrum:cf4bd670091f": {
+   "comp": "₹50,000 - ₹4L / yr",
+   "company": "Sightspectrum",
+   "first_seen": "2026-12-09",
+   "location": "Mumbai, Navi Mumbai, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-sightspectrum-mumbai-navi-mumbai-2-to-4-years-091226010062",
+   "workplace": "Work From Office"
+  },
   "sightspectrum:f25ca6477889": {
    "company": "Sightspectrum",
    "first_seen": "2026-12-04",
@@ -293143,6 +295557,20 @@
    "url": "https://www.naukri.com/job-listings-senior-software-developer-simplify-alpha-hyderabad-6-to-10-years-191126035336",
    "workplace": "Work From Office"
   },
+  "simpliigence:d86f1846f8b9": {
+   "company": "Simpliigence",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Quality Engineer (Backend)",
+   "url": "https://www.naukri.com/job-listings-senior-quality-engineer-backend-simpliigence-bengaluru-7-to-12-years-091226022309",
+   "workplace": "Hybrid"
+  },
   "simplotel:faa3c3566cf5": {
    "company": "Simplotel",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4487570824",
@@ -293571,6 +295999,20 @@
    "tier": "senior",
    "title": "Senior Endur Developer",
    "url": "https://www.linkedin.com/jobs/view/4486705248"
+  },
+  "sketch-brahma-technologies:68d90d786e56": {
+   "company": "Sketch Brahma Technologies",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer || 5-7 yrs || Bangalore || Immediate Joiner",
+   "url": "https://www.naukri.com/job-listings-java-developer-5-7-yrs-bangalore-immediate-joiner-sketch-brahma-technologies-bengaluru-4-to-8-years-091226050580",
+   "workplace": "Work From Office"
   },
   "sketch-brahma-technologies:73967817a537": {
    "company": "Sketch Brahma Technologies",
@@ -294279,6 +296721,20 @@
    "tier": "mid",
    "title": "Java Back End Developer",
    "url": "https://www.naukri.com/job-listings-java-back-end-developer-smart-ims-bengaluru-3-to-5-years-261026016153",
+   "workplace": "Work From Office"
+  },
+  "smart-ims:46862a6f765e": {
+   "company": "Smart Ims",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Walk-in || Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-smart-ims-bengaluru-3-to-5-years-091226010492",
    "workplace": "Work From Office"
   },
   "smart-ims:5b2ac692ea23": {
@@ -296993,6 +299449,45 @@
    "tier": "senior",
    "title": "Senior Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4495032395"
+  },
+  "somnetics-som-imaging-informatics-pvt-ltd:985ecb9ff8b9": {
+   "company": "Somnetics (Som Imaging Informatics Pvt. Ltd.)",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4497962063",
+   "first_seen": "2026-12-09",
+   "location": "Greater Kolkata Area",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "React",
+     "TypeScript",
+     "ERP domain experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "PostgreSQL",
+     "Docker"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time by 75% and delivered a delegation microservice that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Java and Spring Boot backend expertise",
+     "Microservices architecture experience",
+     "REST API development and database optimization"
+    ],
+    "score": 65,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full Stack Engineer [Java React]",
+   "url": "https://www.linkedin.com/jobs/view/4497962063"
   },
   "somnetics:99baeaaf9a49": {
    "company": "Somnetics",
@@ -300625,6 +303120,44 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-react-js-srs-infoway-noida-hyderabad-gurugram-5-to-10-years-021226053055",
    "workplace": "Hybrid"
   },
+  "srs-infoway:20eb22ae13e5": {
+   "comp": "₹10L - ₹15L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-09",
+   "location": "Bangalore Rural, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Microservices and REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Back End Developer",
+   "url": "https://www.naukri.com/job-listings-java-back-end-developer-srs-infoway-bangalore-rural-7-to-10-years-091226056203",
+   "workplace": "Hybrid"
+  },
   "srs-infoway:323819919251": {
    "comp": "₹10L - ₹20L / yr",
    "company": "SRS Infoway",
@@ -301044,6 +303577,19 @@
    "tier": "mid",
    "title": "Full Stack Developer",
    "url": "https://jobs.standardchartered.com/job/Full-Stack-Developer/64167-en_GB"
+  },
+  "standard-chartered-bank:69140edc24b0": {
+   "company": "Standard Chartered Bank",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr Software Engineer",
+   "url": "https://jobs.standardchartered.com/job/Sr-Software-Engineer/66035-en_GB"
   },
   "standard-chartered-bank:696d98c95f4c": {
    "company": "Standard Chartered Bank",
@@ -302737,6 +305283,45 @@
    "title": "Senior Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4440549911"
   },
+  "straatix-partners:2e4b4420ef1f": {
+   "company": "Straatix Partners",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4498686361",
+   "first_seen": "2026-12-09",
+   "location": "Bangalore Urban, Karnataka, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "TypeScript",
+     "Node.js",
+     "7+ years experience"
+    ],
+    "keywords": [
+     "REST API",
+     "OAuth 2.0",
+     "AWS",
+     "Microservices",
+     "Docker"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and engineered an OAuth 2.0 middleware securing 10+ services, demonstrating strong backend leadership.",
+    "reasons": [
+     "6+ years of experience in Java backend systems",
+     "Expertise in REST APIs and OAuth 2.0",
+     "Experience with AWS and microservices architecture"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-08",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr. Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4498686361"
+  },
   "straatix-partners:3133ee96e6f5": {
    "company": "Straatix Partners",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4489566066",
@@ -302783,6 +305368,45 @@
    "title": "Alteryx Developer",
    "url": "https://www.naukri.com/job-listings-alteryx-developer-straive-hyderabad-4-to-9-years-221026035751",
    "workplace": "Hybrid"
+  },
+  "straive:761078b65ab9": {
+   "company": "Straive",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4497954014",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "C#",
+     ".NET Core",
+     "SQL Server"
+    ],
+    "keywords": [
+     "REST API",
+     "Microservices",
+     "SQL",
+     "OAuth 2.0",
+     "CI/CD"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I have 6+ years of experience architecting enterprise-scale backend systems, including a delegation microservice in Spring Boot that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Primary language is Java",
+     "Extensive backend architecture experience",
+     "Senior-level engineering background"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497954014"
   },
   "strategy:6d5c19bcc963": {
    "company": "Strategy",
@@ -306587,6 +309211,21 @@
    "url": "https://www.naukri.com/job-listings-senior-full-stack-developer-team-lead-synergy-technology-services-mumbai-6-to-11-years-041226013244",
    "workplace": "Work From Office"
   },
+  "synfosys-business-solutions:b365d56b47be": {
+   "comp": "₹4L - ₹6L / yr",
+   "company": "synfosys business solutions",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "TS, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer Engineer",
+   "url": "https://in.indeed.com/viewjob?jk=b929d081477de8f2"
+  },
   "syniverse:14722ca6cb36": {
    "company": "Syniverse",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4467362958",
@@ -308190,6 +310829,45 @@
    "title": "Senior Engineer, Software Engineering - Java [T500-30537]",
    "url": "https://www.linkedin.com/jobs/view/4485317511"
   },
+  "talent500:9eb4cf673c7a": {
+   "company": "Talent500",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4500292353",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "React/Angular/Vue.js frontend",
+     "Kafka",
+     "Kubernetes"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average fix time by 75% and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of Java and Spring Boot experience",
+     "Microservices and REST API development",
+     "AWS cloud and AI-assisted development tools"
+    ],
+    "score": 75,
+    "verdict": "good"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Development Engineer - Java [T500-28669]",
+   "url": "https://www.linkedin.com/jobs/view/4500292353"
+  },
   "talent500:cca7737e9b78": {
    "company": "Talent500",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4482863514",
@@ -308489,6 +311167,20 @@
    "title": "Java Developer - Banking",
    "url": "https://www.naukri.com/job-listings-java-developer-banking-talentifi-x-bengaluru-5-to-6-years-271126012893",
    "workplace": "Work From Office"
+  },
+  "talentnest-solutions:96b447c2bbfa": {
+   "comp": "₹6.57L - ₹18L / yr",
+   "company": "TalentNest Solutions",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Oracle Retail XStore Developer",
+   "url": "https://in.indeed.com/viewjob?jk=90091d7823559919"
   },
   "talentnexus-solutions:937839f1219b": {
    "comp": "₹32L / yr",
@@ -310053,6 +312745,20 @@
    "tier": "mid",
    "title": "Engineer - Platform Engineering",
    "url": "https://www.linkedin.com/jobs/view/4494381966"
+  },
+  "tata-communications:ceebdcf6bbea": {
+   "company": "Tata Communications",
+   "first_seen": "2026-12-09",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Developer",
+   "url": "https://www.naukri.com/job-listings-senior-java-developer-tata-communications-chennai-5-to-6-years-091226039029",
+   "workplace": "Work From Office"
   },
   "tata-consultancy-services:003ab5ddcf1d": {
    "company": "Tata Consultancy Services",
@@ -314099,6 +316805,21 @@
    "url": "https://www.naukri.com/job-listings-technical-software-lead-tech-ahir-gandhinagar-3-to-8-years-041126022416",
    "workplace": "Work From Office"
   },
+  "tech-beam-design-private-limited:5ae8710a335b": {
+   "comp": "₹32L - ₹35L / yr",
+   "company": "Tech Beam Design Private Limited",
+   "first_seen": "2026-12-09",
+   "location": "Remote, India",
+   "posted_at": "2026-12-09",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Data Platform Engineer",
+   "url": "https://in.indeed.com/viewjob?jk=2a128486174166b0",
+   "workplace": "Remote"
+  },
   "tech-bluwork:687261409228": {
    "comp": "₹24L - ₹30L / yr",
    "company": "Tech Bluwork",
@@ -314959,6 +317680,22 @@
    "tier": "mid",
    "title": "Full Stack Developer (Angular + Java + React)",
    "url": "https://in.indeed.com/viewjob?jk=ff17f96401fd1b39",
+   "workplace": "Remote"
+  },
+  "tech-next:78fa48f34014": {
+   "comp": "₹80,000 - ₹140,000 / month",
+   "company": "Tech Next",
+   "employment_type": "Fulltime, Contract",
+   "first_seen": "2026-12-09",
+   "location": "Remote, India",
+   "posted_at": "2026-12-09",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior MCP / Backend Integration Engineer",
+   "url": "https://in.indeed.com/viewjob?jk=d634cddb416615fe",
    "workplace": "Remote"
   },
   "tech-next:cc4977a3e4f8": {
@@ -316078,6 +318815,21 @@
    "tier": "senior",
    "title": "Senior Java Developer _Mumbai location @F2F must",
    "url": "https://www.naukri.com/job-listings-senior-java-developer-mumbai-location-f2f-must-techouts-mumbai-navi-mumbai-pune-6-to-9-years-261126015634",
+   "workplace": "Work From Office"
+  },
+  "techouts:f3b3a362cea7": {
+   "comp": "₹5L - ₹15L / yr",
+   "company": "Techouts",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-techouts-hyderabad-4-to-7-years-091226010335",
    "workplace": "Work From Office"
   },
   "techouts:fbd517e1e094": {
@@ -317347,6 +320099,20 @@
    "tier": "mid",
    "title": "Java Backend Developer",
    "url": "https://www.naukri.com/job-listings-java-backend-developer-tekskills-kolkata-5-to-10-years-131026933983",
+   "workplace": "Work From Office"
+  },
+  "tekskills:b173711b8ea2": {
+   "company": "Tekskills",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer - QT, QML",
+   "url": "https://www.naukri.com/job-listings-software-engineer-qt-qml-tekskills-bengaluru-2-to-4-years-091226053781",
    "workplace": "Work From Office"
   },
   "tekskills:bb88d2f28948": {
@@ -321602,6 +324368,40 @@
    "url": "https://www.naukri.com/job-listings-senior-java-developer-datacom-networking-think-people-solutions-chennai-bengaluru-5-to-10-years-081226054456",
    "workplace": "Hybrid"
   },
+  "think-people-solutions:39e09419b2c6": {
+   "comp": "₹18L - ₹33L / yr",
+   "company": "Think People Solutions",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Ping Identity",
+     "Identity and Access Management"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a custom OAuth 2.0 middleware API integrated with Okta, securing access to 10+ services and measurably reducing access-related support tickets.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and backend systems expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Ping Developer",
+   "url": "https://www.naukri.com/job-listings-ping-developer-think-people-solutions-bengaluru-9-to-14-years-091226058600",
+   "workplace": "Hybrid"
+  },
   "think-people-solutions:3b20ab7e1410": {
    "comp": "₹16L - ₹31L / yr",
    "company": "Think People Solutions",
@@ -325498,6 +328298,20 @@
    "url": "https://www.naukri.com/job-listings-senior-software-engineer-travtech-software-bengaluru-3-to-8-years-081226057043",
    "workplace": "Work From Office"
   },
+  "tredence:1e852825b38f": {
+   "company": "Tredence",
+   "first_seen": "2026-12-09",
+   "location": "Pune, India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Full Stack Engineer",
+   "url": "https://www.naukri.com/job-listings-senior-full-stack-engineer-tredence-analytics-solutions-private-limited-pune-4-to-8-years-091226056948",
+   "workplace": "Work From Office"
+  },
   "tredence:85a25d5be238": {
    "company": "Tredence",
    "first_seen": "2026-11-20",
@@ -325775,6 +328589,42 @@
    "title": "Fullstack Lead",
    "url": "https://www.naukri.com/job-listings-fullstack-lead-trigent-software-hyderabad-bengaluru-6-to-11-years-121026001580",
    "workplace": "Hybrid"
+  },
+  "trigent-software:576eda6b7681": {
+   "company": "Trigent Software",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "OpenSearch",
+     "Kubernetes"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security fix time from 1 day to 2–3 hours and enabled a $10M ARR renewal through critical backend system improvements.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Spring Boot microservices for a BPM platform",
+     "Java 17 backend development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend Developer - Spring Boot OpenSearch Kubernetes",
+   "url": "https://www.naukri.com/job-listings-java-backend-developer-spring-boot-opensearch-kubernetes-trigent-software-bengaluru-5-to-10-years-091226004967",
+   "workplace": "Work From Office"
   },
   "trigent-software:585a2888463e": {
    "comp": "₹15L - ₹30L / yr",
@@ -326213,6 +329063,21 @@
    "tier": "senior",
    "title": "Senior Software Engineer - Content Acquisition",
    "url": "https://www.linkedin.com/jobs/view/4454029345"
+  },
+  "trishiv-ai-tech-services:f29822057542": {
+   "comp": "₹12L - ₹15.96L / yr",
+   "company": "Trishiv Ai Tech Services",
+   "first_seen": "2026-12-09",
+   "location": "Mumbai, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Esb Developer",
+   "url": "https://www.naukri.com/job-listings-esb-developer-trishiv-ai-tech-services-mumbai-6-to-9-years-091226048041",
+   "workplace": "Work From Office"
   },
   "trism:71e1bf1d49fd": {
    "company": "TRISM",
@@ -327559,6 +330424,42 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-tway-it-labs-bengaluru-6-to-9-years-221126002711",
    "workplace": "Work From Office"
   },
+  "twilio:1f3ca2897223": {
+   "company": "Twilio",
+   "detail_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs/8247112",
+   "first_seen": "2026-12-09",
+   "location": "Remote - India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Kubernetes"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "AWS",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time from 1 day to 2–3 hours, while delivering scalable microservices in Java and AWS.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot microservices",
+     "Extensive AWS cloud infrastructure and CI/CD experience",
+     "Proven track record of owning end-to-end service delivery and production incident resolution"
+    ],
+    "score": 95,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-10-06",
+   "role": "software",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer (L2)",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8247112"
+  },
   "twilio:2b1e3e27f94a": {
    "company": "Twilio",
    "detail_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs/8319386",
@@ -328832,6 +331733,21 @@
    "tier": "mid",
    "title": "SDE2 - Backend (Java / Spring Boot)",
    "url": "https://www.linkedin.com/jobs/view/4482641755"
+  },
+  "uni-eservices-hr-solutions:8d22cec214f3": {
+   "comp": "₹10L - ₹12L / yr",
+   "company": "Uni-eservices & Hr Solutions",
+   "first_seen": "2026-12-09",
+   "location": "Navi Mumbai, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Developer For Banking IT Company - Navi Mumbai",
+   "url": "https://www.naukri.com/job-listings-senior-java-developer-for-banking-it-company-navi-mumbai-uni-eservices-hr-solutions-navi-mumbai-5-to-8-years-091226020120",
+   "workplace": "Work From Office"
   },
   "unico-connect:b7ffdb1ca9f7": {
    "company": "Unico Connect",
@@ -334674,6 +337590,21 @@
    "title": "Java Developer",
    "url": "https://www.linkedin.com/jobs/view/4472518116"
   },
+  "velagala-venkata-lakshmi:44b87bffd8c6": {
+   "comp": "₹2.4L - ₹3L / yr",
+   "company": "Velagala Venkata Lakshmi",
+   "first_seen": "2026-12-09",
+   "location": "Nagpur, India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Full Stack Developer & Team Lead",
+   "url": "https://www.naukri.com/job-listings-full-stack-developer-team-lead-jora-ai-nagpur-1-to-3-years-091226053706",
+   "workplace": "Work From Office"
+  },
   "velocious-solutions-pvt-ltd:e13e9ddaad21": {
    "company": "Velocious Solutions Pvt. Ltd.",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4477353134",
@@ -334862,6 +337793,21 @@
    "tier": "senior",
    "title": "Senior Software Engineer",
    "url": "https://in.indeed.com/viewjob?jk=eb1fc352bf8ad671"
+  },
+  "vensai-technologies:84ae65843cdd": {
+   "comp": "₹2.5L - ₹5L / yr",
+   "company": "Vensai Technologies",
+   "first_seen": "2026-12-09",
+   "location": "Visakhapatnam(Siripuram), India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer",
+   "url": "https://www.naukri.com/job-listings-software-developer-vensai-technologies-visakhapatnam-3-to-5-years-091226024988",
+   "workplace": "Work From Office"
   },
   "vensai-technologies:c617b48b89da": {
    "company": "Vensai Technologies",
@@ -336136,6 +339082,20 @@
    "url": "https://www.naukri.com/job-listings-industrial-automation-software-engineer-vinsak-navi-mumbai-5-to-8-years-041226030914",
    "workplace": "Work From Office"
   },
+  "vipany-global:256d1ccfd726": {
+   "company": "Vipany Global",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-09",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Fullstack Developer",
+   "url": "https://www.naukri.com/job-listings-fullstack-developer-vipany-global-hyderabad-6-to-10-years-091226058463",
+   "workplace": "Hybrid"
+  },
   "vipany-global:27bff2f6ec6f": {
    "comp": "₹10L - ₹13L / yr",
    "company": "Vipany Global",
@@ -336682,6 +339642,40 @@
    "tier": "lead",
    "title": "Lead and Senior Lead Software Engineer",
    "url": "https://www.naukri.com/job-listings-lead-and-senior-lead-software-engineer-virtusa-hyderabad-chennai-bengaluru-6-to-11-years-191126012915",
+   "workplace": "Hybrid"
+  },
+  "virtusa:1259b4a0c37b": {
+   "company": "Virtusa",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture experience"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java FSD _Hiring _Hyderabad (F2F _12th Dec)",
+   "url": "https://www.naukri.com/job-listings-java-fsd-hiring-hyderabad-f2f-12th-dec-virtusa-hyderabad-6-to-11-years-091226005762",
    "workplace": "Hybrid"
   },
   "virtusa:128d9a19e2e1": {
@@ -337236,6 +340230,20 @@
    "tier": "mid",
    "title": "Apigee Developer",
    "url": "https://www.naukri.com/job-listings-apigee-developer-virtusa-hyderabad-5-to-10-years-081226056917",
+   "workplace": "Work From Office"
+  },
+  "virtusa:62e6a1bff10d": {
+   "company": "Virtusa",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java developer with Lang graph",
+   "url": "https://www.naukri.com/job-listings-java-developer-with-lang-graph-virtusa-hyderabad-chennai-bengaluru-6-to-10-years-091226056890",
    "workplace": "Work From Office"
   },
   "virtusa:702f96add22d": {
@@ -338155,6 +341163,20 @@
    "url": "https://www.linkedin.com/jobs/view/4481427216",
    "workplace": "Work From Office"
   },
+  "virtusa:ef821fe5ed1e": {
+   "company": "Virtusa",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Java Full Stack Lead",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-lead-virtusa-hyderabad-6-to-11-years-091226055785",
+   "workplace": "Work From Office"
+  },
   "virtusa:effee226f393": {
    "company": "Virtusa",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4480626107",
@@ -338571,6 +341593,20 @@
    "tier": "mid",
    "title": "Software Engineer-2",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Software-Engineer-2_REF081481W"
+  },
+  "visa:d2663bf84bc1": {
+   "company": "Visa",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr. SW Engineer (3+ yrs, RAG, LLM, Agent, Java/Pyton)",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-SW-Engineer--3--yrs--RAG--LLM--Agent--Java-Pyton-_REF091303W"
   },
   "visa:e3387f7333ee": {
    "company": "Visa",
@@ -339224,6 +342260,45 @@
    "tier": "mid",
    "title": "Guidewire PolicyCenter Configuration Developer",
    "url": "https://www.naukri.com/job-listings-guidewire-policycenter-configuration-developer-m-s-vlink-india-pvt-ltd-hyderabad-chennai-bengaluru-5-to-10-years-221026912312",
+   "workplace": "Work From Office"
+  },
+  "vlink:658ffe368f93": {
+   "company": "Vlink",
+   "first_seen": "2026-12-09",
+   "location": "Navi Mumbai, Mumbai (All Areas), India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "OpenPages platform experience",
+     "IBM OpenPages domain knowledge"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and delivered Java modules for enterprise-scale systems.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "Microservices and REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Open Pages Developers",
+   "url": "https://www.naukri.com/job-listings-open-pages-developers-vlink-navi-mumbai-mumbai-all-areas-4-to-7-years-091226002438",
    "workplace": "Work From Office"
   },
   "vlink:6bf1ed8ff97f": {
@@ -340049,6 +343124,20 @@
    "tier": "senior",
    "title": "Sr. Engineer – Software Engineering",
    "url": "https://www.linkedin.com/jobs/view/4482840939"
+  },
+  "vontier:5e77eaf16717": {
+   "company": "Vontier",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "KA, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineering II",
+   "url": "https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/907"
   },
   "vontier:62f117155724": {
    "company": "Vontier",
@@ -342290,6 +345379,21 @@
    "tier": "senior",
    "title": "Senior Backend Engineer",
    "url": "https://www.linkedin.com/jobs/view/4477367862"
+  },
+  "weekday:838fd558456a": {
+   "comp": "₹13L - ₹25L / yr",
+   "company": "Weekday",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "MH, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer",
+   "url": "https://jobs.lever.co/weekdayworks/236fe8b3-0300-4d20-ab7e-792d672ff7c4?lever-source=Indeed"
   },
   "weekday:a35d1fd854c1": {
    "comp": "₹5L - ₹15L / yr",
@@ -348919,6 +352023,20 @@
    "title": "Senior Full Stack Developer",
    "url": "https://www.linkedin.com/jobs/view/4489738110"
   },
+  "xpertlab-technologies:7cac35b92610": {
+   "company": "Xpertlab Technologies",
+   "first_seen": "2026-12-09",
+   "location": "Junagadh, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer",
+   "url": "https://xpertlab.com/career/software-developer/",
+   "workplace": "Work From Office"
+  },
   "xpetize:370abd367a16": {
    "company": "Xpetize",
    "first_seen": "2026-11-26",
@@ -353446,6 +356564,21 @@
    "url": "https://www.naukri.com/job-listings-senior-java-developer-zetamicron-technologies-kochi-6-to-8-years-131126032321",
    "workplace": "Work From Office"
   },
+  "zetory-tech:1d2833b034a2": {
+   "comp": "₹8L - ₹13L / yr",
+   "company": "Zetory Tech",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Tester",
+   "url": "https://www.naukri.com/job-listings-software-tester-zetory-tech-hyderabad-5-to-10-years-091226043477",
+   "workplace": "Hybrid"
+  },
   "zettamine-labs:16d20c18099b": {
    "comp": "₹13L - ₹19L / yr",
    "company": "Zettamine Labs",
@@ -353588,6 +356721,45 @@
    "tier": "mid",
    "title": "Backend Engineer",
    "url": "https://www.linkedin.com/jobs/view/4482232032"
+  },
+  "zillow:6b5063d61602": {
+   "company": "Zillow",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4500013653",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2026-12-09",
+    "basis": "description",
+    "gaps": [
+     "Go",
+     "Temporal",
+     "Kafka"
+    ],
+    "keywords": [
+     "AWS",
+     "REST API",
+     "Microservices",
+     "SQL",
+     "Docker"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I have 6+ years of experience architecting enterprise-scale backend systems, including a delegation microservice that reduced manual handoffs by 40% and optimized REST API latency by 28%.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Spring Boot microservices for a BPM platform",
+     "REST API latency reduction via Redis caching"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-08",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Development Engineer (Q2C Platform)",
+   "url": "https://www.linkedin.com/jobs/view/4500013653"
   },
   "zillow:85c35ceae66c": {
    "company": "Zillow",
@@ -354594,17 +357766,17 @@
   },
   "Agoda": {
    "best": 357,
-   "last": 301,
+   "last": 305,
    "last_ok": "2026-12-09"
   },
   "Airbnb": {
    "best": 217,
-   "last": 184,
+   "last": 185,
    "last_ok": "2026-12-09"
   },
   "Amazon": {
    "best": 247,
-   "last": 232,
+   "last": 235,
    "last_ok": "2026-12-09"
   },
   "Applied Materials": {
@@ -354649,12 +357821,12 @@
   },
   "CRED": {
    "best": 15,
-   "last": 10,
+   "last": 11,
    "last_ok": "2026-12-09"
   },
   "Capital One": {
    "best": 264,
-   "last": 223,
+   "last": 219,
    "last_ok": "2026-12-09"
   },
   "Ciena": {
@@ -354674,22 +357846,22 @@
   },
   "Cloudflare": {
    "best": 551,
-   "last": 540,
+   "last": 542,
    "last_ok": "2026-12-09"
   },
   "Coinbase": {
    "best": 286,
-   "last": 256,
+   "last": 250,
    "last_ok": "2026-12-09"
   },
   "Databricks": {
    "best": 929,
-   "last": 819,
+   "last": 821,
    "last_ok": "2026-12-09"
   },
   "Datadog": {
    "best": 445,
-   "last": 395,
+   "last": 391,
    "last_ok": "2026-12-09"
   },
   "Deutsche Bank": {
@@ -354704,7 +357876,7 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 364,
+   "last": 354,
    "last_ok": "2026-12-09"
   },
   "Expedia": {
@@ -354724,12 +357896,12 @@
   },
   "Fivetran": {
    "best": 210,
-   "last": 177,
+   "last": 179,
    "last_ok": "2026-12-09"
   },
   "Flexport": {
-   "best": 219,
-   "last": 219,
+   "best": 221,
+   "last": 221,
    "last_ok": "2026-12-09"
   },
   "Freshworks": {
@@ -354739,7 +357911,7 @@
   },
   "GitLab": {
    "best": 259,
-   "last": 232,
+   "last": 236,
    "last_ok": "2026-12-09"
   },
   "Google": {
@@ -354749,7 +357921,7 @@
   },
   "Groww": {
    "best": 11,
-   "last": 10,
+   "last": 11,
    "last_ok": "2026-12-09"
   },
   "HP": {
@@ -354759,12 +357931,12 @@
   },
   "HackerRank": {
    "best": 33,
-   "last": 31,
+   "last": 30,
    "last_ok": "2026-12-09"
   },
   "Harvey": {
    "best": 395,
-   "last": 350,
+   "last": 348,
    "last_ok": "2026-12-09"
   },
   "Hevo Data": {
@@ -354774,12 +357946,12 @@
   },
   "HighRadius": {
    "best": 80,
-   "last": 69,
+   "last": 67,
    "last_ok": "2026-12-09"
   },
   "InMobi": {
    "best": 82,
-   "last": 64,
+   "last": 68,
    "last_ok": "2026-12-09"
   },
   "Indeed India (JobSpy)": {
@@ -354794,12 +357966,12 @@
   },
   "Komodo Health": {
    "best": 28,
-   "last": 17,
+   "last": 18,
    "last_ok": "2026-12-09"
   },
   "LinkedIn (JobSpy)": {
    "best": 482,
-   "last": 92,
+   "last": 136,
    "last_ok": "2026-12-09"
   },
   "Lowe's": {
@@ -354814,22 +357986,22 @@
   },
   "Meesho": {
    "best": 65,
-   "last": 61,
+   "last": 63,
    "last_ok": "2026-12-09"
   },
   "Mindtickle": {
    "best": 22,
-   "last": 16,
+   "last": 17,
    "last_ok": "2026-12-09"
   },
   "Mixpanel": {
    "best": 66,
-   "last": 37,
+   "last": 40,
    "last_ok": "2026-12-09"
   },
   "MongoDB": {
-   "best": 434,
-   "last": 433,
+   "best": 441,
+   "last": 441,
    "last_ok": "2026-12-09"
   },
   "Morgan Stanley": {
@@ -354844,17 +358016,17 @@
   },
   "Naukri (JobSpy)": {
    "best": 399,
-   "last": 313,
+   "last": 375,
    "last_ok": "2026-12-09"
   },
   "Netskope": {
    "best": 151,
-   "last": 135,
+   "last": 140,
    "last_ok": "2026-12-09"
   },
   "New Relic": {
    "best": 58,
-   "last": 44,
+   "last": 40,
    "last_ok": "2026-12-09"
   },
   "NielsenIQ": {
@@ -354879,7 +358051,7 @@
   },
   "Okta": {
    "best": 399,
-   "last": 344,
+   "last": 346,
    "last_ok": "2026-12-09"
   },
   "PayPal": {
@@ -354894,7 +358066,7 @@
   },
   "PubMatic": {
    "best": 86,
-   "last": 83,
+   "last": 80,
    "last_ok": "2026-12-09"
   },
   "Red Hat": {
@@ -354909,7 +358081,7 @@
   },
   "Rubrik": {
    "best": 240,
-   "last": 231,
+   "last": 235,
    "last_ok": "2026-12-09"
   },
   "Sabre": {
@@ -354919,23 +358091,23 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 101,
+   "last": 100,
    "last_ok": "2026-12-09"
   },
   "Samsara": {
    "best": 340,
-   "last": 307,
+   "last": 313,
    "last_ok": "2026-12-09"
   },
   "Sarvam AI": {
    "best": 59,
-   "last": 47,
+   "last": 48,
    "last_ok": "2026-12-09"
   },
   "ServiceNow": {
    "best": 100,
-   "last": 0,
-   "last_ok": "2026-12-02"
+   "last": 2,
+   "last_ok": "2026-12-09"
   },
   "Sigmoid": {
    "best": 48,
@@ -354944,7 +358116,7 @@
   },
   "Snowflake": {
    "best": 417,
-   "last": 417,
+   "last": 413,
    "last_ok": "2026-12-09"
   },
   "State Street": {
@@ -354954,7 +358126,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 738,
+   "last": 736,
    "last_ok": "2026-12-09"
   },
   "Target": {
@@ -354969,17 +358141,17 @@
   },
   "Toast": {
    "best": 361,
-   "last": 274,
+   "last": 276,
    "last_ok": "2026-12-09"
   },
   "Twilio": {
    "best": 145,
-   "last": 100,
+   "last": 108,
    "last_ok": "2026-12-09"
   },
   "Verizon": {
    "best": 149,
-   "last": 136,
+   "last": 135,
    "last_ok": "2026-12-09"
   },
   "Waymo": {
@@ -355004,12 +358176,12 @@
   },
   "Zeta": {
    "best": 38,
-   "last": 37,
+   "last": 38,
    "last_ok": "2026-12-09"
   },
   "Zscaler": {
    "best": 396,
-   "last": 360,
+   "last": 361,
    "last_ok": "2026-12-09"
   },
   "eBay": {
@@ -355018,6 +358190,6 @@
    "last_ok": "2026-11-25"
   }
  },
- "updated": "2026-12-09T02:28:02Z",
+ "updated": "2026-12-09T18:49:53Z",
  "version": 1
 }
