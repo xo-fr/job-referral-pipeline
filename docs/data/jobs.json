@@ -5399,6 +5399,45 @@
    "title": "Custom Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4479212088"
   },
+  "accenture-in-india:af186c00a3df": {
+   "company": "Accenture in India",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4448382913",
+   "first_seen": "2026-12-21",
+   "location": "Jaipur, Rajasthan, India",
+   "match": {
+    "at": "2026-12-21",
+    "basis": "description",
+    "gaps": [
+     "SAP ABAP Development for HANA",
+     "CDS views",
+     "AMDP / SQLScript"
+    ],
+    "keywords": [
+     "SQL",
+     "REST API",
+     "CI/CD",
+     "AWS",
+     "Microservices"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time by 75% and delivered a delegation microservice that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Java backend expertise",
+     "Microservices architecture experience",
+     "AI/LLM integration skills"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-20",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Custom Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4448382913"
+  },
   "accenture-in-india:afe7e36424ac": {
    "company": "Accenture in India",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4490742638",
@@ -200113,6 +200152,45 @@
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136692&source=JB_Naukri",
    "workplace": "Work From Office"
   },
+  "ibm:e1ff4457d118": {
+   "company": "IBM",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4493865601",
+   "first_seen": "2026-12-21",
+   "location": "Mumbai Metropolitan Region",
+   "match": {
+    "at": "2026-12-21",
+    "basis": "description",
+    "gaps": [
+     "Frontend framework experience",
+     "eCommerce platform experience",
+     "CRM system integration"
+    ],
+    "keywords": [
+     "Java",
+     "REST API",
+     "Python",
+     "SQL",
+     "Cloud infrastructure"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that automated task reassignment and reduced manual handoffs by 40%, while also leading the remediation of 1,200+ security vulnerabilities.",
+    "reasons": [
+     "6+ years of Java backend experience",
+     "Extensive work with REST APIs and microservices",
+     "Cloud infrastructure experience with AWS"
+    ],
+    "score": 75,
+    "verdict": "good"
+   },
+   "posted_at": "2026-12-19",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Application Developer-Experience Fullstack",
+   "url": "https://www.linkedin.com/jobs/view/4493865601"
+  },
   "ibm:e8ae7e046bb5": {
    "company": "IBM",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4483469827",
@@ -369357,6 +369435,45 @@
    "title": "Software Development Engineer",
    "url": "https://wd3.myworkdaysite.com/en-US/recruiting/modaxo/Trellint/job/India---Bangalore/Software-Development-Engineer_R61027"
   },
+  "trellint:968b3684dbba": {
+   "company": "Trellint",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4503303762",
+   "first_seen": "2026-12-21",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2026-12-21",
+    "basis": "description",
+    "gaps": [
+     "IBM WebSphere",
+     "MQ Manager",
+     "MS SQL"
+    ],
+    "keywords": [
+     "Java",
+     "SQL",
+     "JUnit",
+     "Jenkins",
+     "Git"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut vulnerability fix time by 75% and have extensive experience delivering enterprise-scale Java microservices and REST APIs.",
+    "reasons": [
+     "6+ years of enterprise Java and Spring Boot experience",
+     "Expertise in Oracle SQL and database optimization",
+     "Proven track record using AI tools like Claude Code and RAG for development"
+    ],
+    "score": 85,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-19",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503303762"
+  },
   "trellix:311e80ae6473": {
    "company": "Trellix",
    "first_seen": "2026-11-30",
@@ -372876,6 +372993,44 @@
    "title": "Performance Engineer- Software Engineer-III",
    "url": "https://www.naukri.com/job-listings-performance-engineer-software-engineer-iii-ukg-noida-4-to-9-years-141126011857",
    "workplace": "Hybrid"
+  },
+  "ukg:911ee95ae0c5": {
+   "company": "UKG",
+   "first_seen": "2026-12-21",
+   "location": "MH, India",
+   "match": {
+    "at": "2026-12-21",
+    "basis": "description",
+    "gaps": [
+     "15+ years experience",
+     "People management role",
+     "Director-level leadership"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "AWS",
+     "REST API",
+     "Microservices"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time by ~75% and led the migration of AWS SDK v1 to v2 across 5+ repositories.",
+    "reasons": [
+     "Senior Software Engineer role",
+     "6+ years of experience",
+     "Individual contributor background"
+    ],
+    "score": 40,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-20",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Dir. Software Engineering",
+   "url": "https://apply.ukg.com/careers/job/893399094652"
   },
   "ukg:bd4b68efbc24": {
    "company": "UKG",
@@ -402174,18 +402329,18 @@
   },
   "Agoda": {
    "best": 357,
-   "last": 300,
-   "last_ok": "2026-12-20"
+   "last": 301,
+   "last_ok": "2026-12-21"
   },
   "Airbnb": {
    "best": 217,
    "last": 190,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Amazon": {
    "best": 247,
    "last": 216,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Applied Materials": {
    "best": 134,
@@ -402200,7 +402355,7 @@
   "Atlan": {
    "best": 10,
    "last": 9,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Autodesk": {
    "best": 33,
@@ -402230,12 +402385,12 @@
   "CRED": {
    "best": 15,
    "last": 14,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Capital One": {
    "best": 264,
    "last": 229,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Ciena": {
    "best": 16,
@@ -402255,22 +402410,22 @@
   "Cloudflare": {
    "best": 561,
    "last": 560,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Coinbase": {
    "best": 286,
    "last": 221,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Databricks": {
    "best": 929,
    "last": 744,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Datadog": {
    "best": 445,
    "last": 392,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Deutsche Bank": {
    "best": 160,
@@ -402280,22 +402435,22 @@
   "Druva": {
    "best": 35,
    "last": 18,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Elastic": {
    "best": 430,
    "last": 323,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Expedia": {
    "best": 134,
-   "last": 112,
-   "last_ok": "2026-12-20"
+   "last": 111,
+   "last_ok": "2026-12-21"
   },
   "Experian": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Fidelity": {
    "best": 18,
@@ -402305,32 +402460,32 @@
   "Fivetran": {
    "best": 210,
    "last": 168,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Flexport": {
    "best": 230,
    "last": 226,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Freshworks": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "GitLab": {
    "best": 259,
    "last": 228,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Groww": {
    "best": 11,
    "last": 10,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "HP": {
    "best": 99,
@@ -402340,32 +402495,32 @@
   "HackerRank": {
    "best": 33,
    "last": 29,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Harvey": {
    "best": 395,
    "last": 317,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Hevo Data": {
    "best": 55,
    "last": 39,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "HighRadius": {
    "best": 80,
    "last": 62,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "InMobi": {
    "best": 82,
    "last": 56,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Indeed India (JobSpy)": {
    "best": 282,
-   "last": 36,
-   "last_ok": "2026-12-20"
+   "last": 28,
+   "last_ok": "2026-12-21"
   },
   "Intel": {
    "best": 202,
@@ -402375,17 +402530,17 @@
   "Komodo Health": {
    "best": 28,
    "last": 18,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "LinkedIn (JobSpy)": {
    "best": 482,
-   "last": 161,
-   "last_ok": "2026-12-20"
+   "last": 176,
+   "last_ok": "2026-12-21"
   },
   "Lowe's": {
    "best": 166,
-   "last": 0,
-   "last_ok": "2026-12-20"
+   "last": 7,
+   "last_ok": "2026-12-21"
   },
   "Mastercard": {
    "best": 275,
@@ -402395,22 +402550,22 @@
   "Meesho": {
    "best": 65,
    "last": 64,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Mindtickle": {
    "best": 22,
    "last": 18,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Mixpanel": {
    "best": 66,
    "last": 37,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "MongoDB": {
    "best": 456,
    "last": 455,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -402424,23 +402579,23 @@
   },
   "Naukri (JobSpy)": {
    "best": 399,
-   "last": 190,
-   "last_ok": "2026-12-20"
+   "last": 125,
+   "last_ok": "2026-12-21"
   },
   "Netskope": {
    "best": 151,
    "last": 132,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "New Relic": {
    "best": 58,
    "last": 40,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "NielsenIQ": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Nike": {
    "best": 175,
@@ -402450,7 +402605,7 @@
   "Notion": {
    "best": 179,
    "last": 172,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Nvidia": {
    "best": 169,
@@ -402460,7 +402615,7 @@
   "Okta": {
    "best": 399,
    "last": 330,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "PayPal": {
    "best": 170,
@@ -402470,12 +402625,12 @@
   "Paytm": {
    "best": 206,
    "last": 188,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "PubMatic": {
    "best": 86,
    "last": 78,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Red Hat": {
    "best": 9,
@@ -402485,12 +402640,12 @@
   "Roblox": {
    "best": 277,
    "last": 257,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Rubrik": {
    "best": 241,
    "last": 241,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Sabre": {
    "best": 44,
@@ -402500,32 +402655,32 @@
   "Salesforce": {
    "best": 113,
    "last": 75,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Samsara": {
    "best": 340,
    "last": 309,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Sarvam AI": {
    "best": 59,
    "last": 45,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "ServiceNow": {
    "best": 100,
    "last": 1,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Sigmoid": {
    "best": 48,
    "last": 47,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Snowflake": {
    "best": 417,
-   "last": 404,
-   "last_ok": "2026-12-20"
+   "last": 405,
+   "last_ok": "2026-12-21"
   },
   "State Street": {
    "best": 161,
@@ -402535,7 +402690,7 @@
   "Stripe": {
    "best": 795,
    "last": 740,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Target": {
    "best": 76,
@@ -402550,22 +402705,22 @@
   "Toast": {
    "best": 361,
    "last": 306,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Twilio": {
    "best": 145,
    "last": 103,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Verizon": {
    "best": 149,
    "last": 127,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Waymo": {
    "best": 382,
    "last": 312,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Wells Fargo": {
    "best": 123,
@@ -402580,17 +402735,17 @@
   "Yugabyte": {
    "best": 21,
    "last": 21,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Zeta": {
    "best": 38,
    "last": 32,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Zscaler": {
    "best": 396,
    "last": 343,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "eBay": {
    "best": 103,
@@ -402598,6 +402753,6 @@
    "last_ok": "2026-12-19"
   }
  },
- "updated": "2026-12-20T20:34:16Z",
+ "updated": "2026-12-21T00:14:55Z",
  "version": 1
 }
