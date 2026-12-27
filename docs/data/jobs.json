@@ -63738,6 +63738,45 @@
    "title": "Full Stack Engineer",
    "url": "https://www.linkedin.com/jobs/view/4505268868"
   },
+  "archer:8791071bb572": {
+   "company": "Archer",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4505272694",
+   "first_seen": "2026-12-27",
+   "location": "Pune Division, Maharashtra, India",
+   "match": {
+    "at": "2026-12-27",
+    "basis": "description",
+    "gaps": [
+     "Kafka",
+     "Kubernetes",
+     "Payments domain"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "REST API",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, which closed a critical customer-reported gap and directly enabled a $10M ARR renewal.",
+    "reasons": [
+     "6+ years of experience with Java and Spring Boot",
+     "Microservices architecture for BPM platform",
+     "Performance engineering experience with REST API latency reduction"
+    ],
+    "score": 85,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-26",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505272694"
+  },
   "archer:8c2c54037581": {
    "company": "Archer",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4490278097",
@@ -67569,6 +67608,42 @@
    "title": "Senior Platform Engineer",
    "url": "https://astra.finance/careers/?ashby_jid=b1aa864a-a3fe-4be2-af44-42d671f6c755",
    "workplace": "Remote"
+  },
+  "astranova-biotech-pvt-ltd:4dd366332ebd": {
+   "comp": "₹3.74L - ₹17L / yr",
+   "company": "Astranova Biotech Pvt Ltd",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-27",
+   "location": "MH, India",
+   "match": {
+    "at": "2026-12-27",
+    "basis": "description",
+    "gaps": [],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "JPA",
+     "Hibernate"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience with Java and Spring Boot",
+     "Expertise in REST API development and microservices",
+     "Proven track record in database optimization and JPA/Hibernate"
+    ],
+    "score": 95,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend Developer",
+   "url": "https://in.indeed.com/viewjob?jk=9718a7432faa3fcc"
   },
   "astranova-mobility:076924526a74": {
    "company": "Astranova Mobility",
@@ -86297,6 +86372,45 @@
    "tier": "mid",
    "title": "Java Developer",
    "url": "https://www.linkedin.com/jobs/view/4491794917"
+  },
+  "bnp-paribas:183cad4cedfd": {
+   "company": "BNP Paribas",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4482493525",
+   "first_seen": "2026-12-27",
+   "location": "Tamil Nadu, India",
+   "match": {
+    "at": "2026-12-27",
+    "basis": "description",
+    "gaps": [
+     "Angular/React frontend framework",
+     "7+ years experience",
+     "WebComponents"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "SQL",
+     "HTML"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and implemented OAuth 2.0 middleware to secure 10+ services.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Spring Boot and REST API development",
+     "OAuth 2.0 and security implementation"
+    ],
+    "score": 65,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-26",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Angular Java Developer",
+   "url": "https://www.linkedin.com/jobs/view/4482493525"
   },
   "bnp-paribas:1baba9636934": {
    "company": "BNP Paribas",
@@ -198452,6 +198566,40 @@
    "url": "https://www.naukri.com/job-listings-walk-in-drive-on-hyderabad-technical-specialist-java-reactjs-hcltech-vijayawada-hyderabad-6-to-11-years-101226021529",
    "workplace": "Work From Office"
   },
+  "hcltech:1c57fc284808": {
+   "company": "HCLTech",
+   "first_seen": "2026-12-27",
+   "location": "KA, India",
+   "match": {
+    "at": "2026-12-27",
+    "basis": "description",
+    "gaps": [],
+    "keywords": [
+     "Spring Boot",
+     "Java",
+     "Hibernate",
+     "REST API",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Spring Boot microservices for a BPM platform",
+     "Hibernate and Spring Data JPA experience",
+     "Java backend development for enterprise systems"
+    ],
+    "score": 95,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Spring Boot Technical Specialist - Hibernate",
+   "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=169127&lang=en_US&jobPipeline=Indeed"
+  },
   "hcltech:1c6386ffe921": {
    "company": "HCLTech",
    "first_seen": "2026-10-15",
@@ -216747,6 +216895,45 @@
    "url": "https://www.naukri.com/job-listings-software-engineer-indium-software-hyderabad-2-to-5-years-011226033646",
    "workplace": "Work From Office"
   },
+  "individual-recruiter:f94195bc298e": {
+   "comp": "₹3.77L - ₹16.2L / yr",
+   "company": "Individual Recruiter",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-27",
+   "location": "Remote, India",
+   "match": {
+    "at": "2026-12-27",
+    "basis": "description",
+    "gaps": [
+     "Rust",
+     "GoLang",
+     "Node.js"
+    ],
+    "keywords": [
+     "Python",
+     "Java",
+     "C++"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time by 75% and have extensive experience building enterprise-scale Java microservices.",
+    "reasons": [
+     "6+ years of professional Java development",
+     "Experience with Python and C++",
+     "Strong background in software engineering best practices"
+    ],
+    "score": 85,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-27",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer",
+   "url": "https://in.indeed.com/viewjob?jk=832b1d426bda6069",
+   "workplace": "Remote"
+  },
   "indmax-it-services:49b3d0192ed6": {
    "company": "Indmax It Services",
    "first_seen": "2026-10-21",
@@ -227916,6 +228103,45 @@
    "url": "https://www.naukri.com/job-listings-software-developer-infovision-labs-bengaluru-3-to-6-years-091226009288",
    "workplace": "Work From Office"
   },
+  "infoway-solution:2e34b055f276": {
+   "company": "Infoway Solution",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4506603473",
+   "first_seen": "2026-12-27",
+   "location": "India",
+   "match": {
+    "at": "2026-12-27",
+    "basis": "description",
+    "gaps": [
+     "Teamcenter PLM",
+     "AIG/T4EA",
+     "ITK customization"
+    ],
+    "keywords": [
+     "Java",
+     "Microservices",
+     "REST API",
+     "C++",
+     "Git"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Java and Microservices experience",
+     "REST API development",
+     "C++ programming skills"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-26",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Teamcenter Integration Developer",
+   "url": "https://www.linkedin.com/jobs/view/4506603473"
+  },
   "infoya:0e5d9d683445": {
    "company": "Infoya",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4486768061",
@@ -238337,6 +238563,42 @@
    "title": "Software Developer",
    "url": "https://www.naukri.com/job-listings-software-developer-jobaaj-com-hyderabad-pune-bengaluru-0-to-1-years-261026000185",
    "workplace": "Work From Office"
+  },
+  "jobaaj-com:c3e21d1fb6a9": {
+   "company": "Jobaaj.com",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4505531189",
+   "first_seen": "2026-12-27",
+   "location": "Hyderabad, Telangana, India",
+   "match": {
+    "at": "2026-12-27",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Full stack experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java backend expertise",
+     "Spring Boot microservices development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer J151",
+   "url": "https://www.linkedin.com/jobs/view/4505531189"
   },
   "jobaaj-com:c8ac5c7b8c85": {
    "company": "Jobaaj.com",
@@ -257546,6 +257808,41 @@
    "tier": "senior",
    "title": "Senior Software Engineer- Java",
    "url": "https://www.linkedin.com/jobs/view/4500108616"
+  },
+  "lseg:23c84e2d8c29": {
+   "company": "LSEG",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4481352361",
+   "first_seen": "2026-12-27",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2026-12-27",
+    "basis": "description",
+    "gaps": [],
+    "keywords": [
+     "Java",
+     "Python",
+     "C++",
+     "AWS",
+     "CI/CD"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow at Rapid7 that cut average fix time by 75% and delivered a no-fix vulnerability solution that directly enabled a $10M ARR renewal.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Extensive AWS cloud and CI/CD experience",
+     "Proven track record in high-scale enterprise backend systems"
+    ],
+    "score": 95,
+    "verdict": "strong"
+   },
+   "posted_at": "2026-12-26",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4481352361"
   },
   "lseg:305367755d00": {
    "company": "LSEG",
@@ -404053,6 +404350,45 @@
    "title": "Java Backend Developer",
    "url": "https://usource.ripplehire.com/candidate/?token=DPrQQlA3qCsiKCEdAnaO&lang=en&source=INDEED&ref=INDEED#detail/job/68135"
   },
+  "ust:69ea33a7a57a": {
+   "company": "UST",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4488530747",
+   "first_seen": "2026-12-27",
+   "location": "Trivandrum, Kerala, India",
+   "match": {
+    "at": "2026-12-27",
+    "basis": "description",
+    "gaps": [
+     "7+ years experience",
+     "React frontend",
+     "Financial services domain"
+    ],
+    "keywords": [
+     "Java",
+     "Python",
+     "REST API",
+     "CI/CD",
+     "Multithreading"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average fix time by 75% and optimized REST API latency by 28% through JVM tuning and Redis caching in high-scale enterprise environments.",
+    "reasons": [
+     "6+ years of Java backend experience",
+     "Strong background in multithreading and concurrency",
+     "Reduced REST API latency by 300ms via JVM tuning and caching"
+    ],
+    "score": 75,
+    "verdict": "good"
+   },
+   "posted_at": "2026-12-26",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead II - Software Engineering- Java- High throughput, Low Latency",
+   "url": "https://www.linkedin.com/jobs/view/4488530747"
+  },
   "ust:6aa08d621074": {
    "company": "UST",
    "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4485084283",
@@ -432657,7 +432993,7 @@
   },
   "Agoda": {
    "best": 357,
-   "last": 295,
+   "last": 294,
    "last_ok": "2026-12-27"
   },
   "Airbnb": {
@@ -432847,7 +433183,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 282,
-   "last": 39,
+   "last": 31,
    "last_ok": "2026-12-27"
   },
   "Intel": {
@@ -432862,7 +433198,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 482,
-   "last": 80,
+   "last": 151,
    "last_ok": "2026-12-27"
   },
   "Lowe's": {
@@ -432907,7 +433243,7 @@
   },
   "Naukri (JobSpy)": {
    "best": 399,
-   "last": 143,
+   "last": 172,
    "last_ok": "2026-12-27"
   },
   "Netskope": {
@@ -432952,7 +433288,7 @@
   },
   "Paytm": {
    "best": 206,
-   "last": 188,
+   "last": 187,
    "last_ok": "2026-12-27"
   },
   "PubMatic": {
@@ -432962,7 +433298,7 @@
   },
   "Red Hat": {
    "best": 9,
-   "last": 9,
+   "last": 0,
    "last_ok": "2026-12-27"
   },
   "Roblox": {
@@ -432987,7 +433323,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 324,
+   "last": 319,
    "last_ok": "2026-12-27"
   },
   "Sarvam AI": {
@@ -433017,7 +433353,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 721,
+   "last": 722,
    "last_ok": "2026-12-27"
   },
   "Target": {
@@ -433072,7 +433408,7 @@
   },
   "Zscaler": {
    "best": 396,
-   "last": 320,
+   "last": 319,
    "last_ok": "2026-12-27"
   },
   "eBay": {
@@ -433081,6 +433417,6 @@
    "last_ok": "2026-12-26"
   }
  },
- "updated": "2026-12-27T06:52:36Z",
+ "updated": "2026-12-27T15:57:53Z",
  "version": 1
 }
