@@ -42166,6 +42166,28 @@
    "employment_type": "Full-time",
    "first_seen": "2026-12-31",
    "location": "KL, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "REST API and Microservices development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -103098,6 +103120,37 @@
    "title": "Senior Software Engineering - Ag & Trading",
    "url": "https://careers.cargill.com/en/job/-/-/23251/102237360160"
   },
+  "cargill:e826efd8336c": {
+   "company": "Cargill",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Enterprise-scale backend systems"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer - Ag & Trading",
+   "url": "https://www.naukri.com/job-listings-senior-software-engineer-ag-trading-cargill-business-services-india-private-limited-bengaluru-8-to-13-years-311226924476",
+   "workplace": "Work From Office"
+  },
   "cargill:f6817907782c": {
    "company": "Cargill",
    "first_seen": "2026-10-21",
@@ -107292,7 +107345,8 @@
    "status": "new",
    "tier": "mid",
    "title": "Java Full Stack Developer with AWS",
-   "url": "https://www.linkedin.com/jobs/view/4473944830"
+   "url": "https://www.linkedin.com/jobs/view/4473944830",
+   "workplace": "Work From Office"
   },
   "cgi:b7dec965fd42": {
    "company": "CGI",
@@ -131118,6 +131172,39 @@
    "title": "Senior Software Engineer",
    "url": "https://in.indeed.com/viewjob?jk=b4932748093eef0d"
   },
+  "codemind-staffing-solutions:b83ac6c35545": {
+   "company": "Codemind Staffing Solutions",
+   "first_seen": "2026-12-31",
+   "location": "Coimbatore, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Outsystems",
+     "Full description",
+     "Low-code development"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led cross-functional teams to remediate 1,200+ security vulnerabilities.",
+    "reasons": [
+     "Java backend expertise",
+     "Microservices architecture",
+     "Enterprise-scale system design"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Outsystems Developer",
+   "url": "https://www.naukri.com/job-listings-outsystems-developer-codemind-staffing-solutions-coimbatore-3-to-6-years-311226925370",
+   "workplace": "Work From Office"
+  },
   "codemongoose-technology-pvt-ltd:708d5b3adbbc": {
    "comp": "₹6L / yr",
    "company": "Codemongoose Technology Pvt. Ltd.",
@@ -136929,6 +137016,46 @@
    "title": "Sr. Software Engineer B2",
    "url": "https://www.linkedin.com/jobs/view/4469473063",
    "workplace": "Work From Office"
+  },
+  "cognna:588ed990cd30": {
+   "company": "COGNNA",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-31",
+   "location": "India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "description",
+    "gaps": [
+     "Python Django",
+     "ReactJS",
+     "7+ years experience"
+    ],
+    "keywords": [
+     "Python",
+     "PostgreSQL",
+     "MySQL",
+     "CI/CD",
+     "GitHub"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow at Rapid7 that cut average security vulnerability fix time by 75%, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Primary backend language is Java",
+     "Extensive cybersecurity domain experience",
+     "Senior-level system design and leadership"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-31",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Full-Stack Engineer - 3-Months Contract",
+   "url": "https://apply.workable.com/j/5910F87215",
+   "workplace": "Remote"
   },
   "cognologix-technologies:0c5784d4ae9d": {
    "company": "Cognologix Technologies",
@@ -180306,7 +180433,8 @@
    "status": "new",
    "tier": "senior",
    "title": "Senior Software Engineer",
-   "url": "https://www.linkedin.com/jobs/view/4483525637"
+   "url": "https://www.linkedin.com/jobs/view/4483525637",
+   "workplace": "Work From Office"
   },
   "fabric:98096848481b": {
    "company": "Fabric",
@@ -188939,7 +189067,8 @@
    "status": "new",
    "tier": "mid",
    "title": "Software Engineer",
-   "url": "https://www.linkedin.com/jobs/view/4470411697"
+   "url": "https://www.linkedin.com/jobs/view/4470411697",
+   "workplace": "Work From Office"
   },
   "ge-vernova:b890ab24ee27": {
    "company": "GE VERNOVA",
@@ -227516,6 +227645,41 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-pan-india-0-2-years-exp-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226023578",
    "workplace": "Hybrid"
   },
+  "infosys:3e834d2a9329": {
+   "company": "Infosys",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the migration of AWS SDK v1 to v2 across 5 repositories.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend development",
+     "AWS cloud infrastructure experience"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java SpringBoot AWS Developer",
+   "url": "https://www.naukri.com/job-listings-java-springboot-aws-developer-infosys-limited-bengaluru-bengaluru-5-to-10-years-311226924373",
+   "workplace": "Work From Office"
+  },
   "infosys:3f153664a9ab": {
    "company": "Infosys",
    "first_seen": "2026-10-20",
@@ -228429,6 +228593,7 @@
   },
   "infosys:52e953ddc9b9": {
    "company": "Infosys",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4506765046",
    "first_seen": "2026-10-20",
    "location": "Hyderabad, Chennai, Bengaluru, India",
    "posted_at": "2026-10-20",
@@ -229978,6 +230143,41 @@
    "title": "Java Angular Full Stack Developer",
    "url": "https://www.naukri.com/job-listings-java-angular-full-stack-developer-infosys-hyderabad-5-to-9-years-191226008038",
    "workplace": "Work From Office"
+  },
+  "infosys:7c35b3a673ff": {
+   "company": "Infosys",
+   "first_seen": "2026-12-31",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Kafka",
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Enterprise-scale backend systems using Java and Spring Boot",
+     "Microservices architecture expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer with Kafka_2027",
+   "url": "https://www.naukri.com/job-listings-java-developer-with-kafka-2027-infosys-hyderabad-chennai-bengaluru-9-to-14-years-311226027669",
+   "workplace": "Hybrid"
   },
   "infosys:7cb06206aa0c": {
    "company": "Infosys",
@@ -231910,6 +232110,40 @@
    "tier": "mid",
    "title": "Java Backend Developer (Kafka)_2026",
    "url": "https://www.naukri.com/job-listings-java-backend-developer-kafka-2026-infosys-hyderabad-chennai-bengaluru-5-to-10-years-091226057110",
+   "workplace": "Hybrid"
+  },
+  "infosys:b09180270b21": {
+   "company": "Infosys",
+   "first_seen": "2026-12-31",
+   "location": "Pune, Coimbatore, Mumbai (All Areas), India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Kafka"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Java backend expertise",
+     "Spring Boot microservices",
+     "Enterprise-scale system design"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer with Kafka_2027",
+   "url": "https://www.naukri.com/job-listings-java-developer-with-kafka-2027-infosys-pune-coimbatore-mumbai-all-areas-11-to-17-years-311226027671",
    "workplace": "Hybrid"
   },
   "infosys:b12a749ec495": {
@@ -269014,6 +269248,41 @@
    "title": "Java Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4486132503"
   },
+  "luxoft:2aec52dd0a64": {
+   "company": "Luxoft",
+   "first_seen": "2026-12-31",
+   "location": "Mumbai, Pune, Chennai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "JavaScript",
+     "Angular",
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "Full description"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full Stack Software Design Engineer (JavaScript/Angular & Java)",
+   "url": "https://www.naukri.com/job-listings-full-stack-software-design-engineer-javascript-angular-java-luxoft-india-llp-mumbai-pune-chennai-5-to-10-years-311226924505",
+   "workplace": "Work From Office"
+  },
   "luxoft:2e3fa4cf583a": {
    "company": "Luxoft",
    "first_seen": "2026-10-26",
@@ -269814,6 +270083,40 @@
    "url": "https://career.luxoft.com/jobs/senior-azure-full-stack-technical-developer-29262",
    "workplace": "Remote"
   },
+  "luxoft:70d02e406c95": {
+   "company": "Luxoft",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture background"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Software Developer",
+   "url": "https://www.naukri.com/job-listings-java-software-developer-luxoft-india-llp-bengaluru-7-to-12-years-311226924485",
+   "workplace": "Work From Office"
+  },
   "luxoft:761825e3e704": {
    "company": "Luxoft",
    "first_seen": "2026-11-04",
@@ -270266,6 +270569,45 @@
    "tier": "senior",
    "title": "Senior Java Developer_Gurugram",
    "url": "https://www.naukri.com/job-listings-senior-java-developer-gurugram-luxoft-gurugram-7-to-12-years-121126016891",
+   "workplace": "Work From Office"
+  },
+  "luxoft:91da1d4d8d4e": {
+   "company": "Luxoft",
+   "first_seen": "2026-12-31",
+   "location": "Mumbai, Chennai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Full-stack experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "SQL",
+     "AWS",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and Spring Boot backend expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Full-Stack Engineer",
+   "url": "https://www.naukri.com/job-listings-senior-full-stack-engineer-luxoft-india-llp-mumbai-chennai-7-to-12-years-311226924504",
    "workplace": "Work From Office"
   },
   "luxoft:95425a726e3f": {
@@ -286315,6 +286657,41 @@
    "tier": "mid",
    "title": "IT - Full Stack Developer",
    "url": "https://www.linkedin.com/jobs/view/4474504672"
+  },
+  "motorola-solutions:161ef216cbf4": {
+   "company": "Motorola Solutions",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Fullstack development"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of backend experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Fullstack Engineer",
+   "url": "https://www.naukri.com/job-listings-fullstack-engineer-motorola-solutions-kodiak-networks-india-private-limited-bengaluru-4-to-9-years-311226924325",
+   "workplace": "Work From Office"
   },
   "motorola-solutions:28c012345be6": {
    "company": "Motorola Solutions",
@@ -309115,6 +309492,45 @@
    "tier": "senior",
    "title": "Senior Full Stack Engineer",
    "url": "https://www.linkedin.com/jobs/view/4478554165"
+  },
+  "numerix:6d58bfc8ff18": {
+   "company": "NumeriX",
+   "first_seen": "2026-12-31",
+   "location": "TS, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "description",
+    "gaps": [
+     "Snowflake data platform",
+     "10+ years experience",
+     "Data warehousing and dimensional modelling"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "PostgreSQL",
+     "AWS",
+     "Python"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I have extensive experience architecting enterprise-scale Java microservices, including a project where I optimized REST API latency by 28% through JVM tuning and Redis caching.",
+    "reasons": [
+     "6+ years of enterprise Java and Spring Boot backend experience",
+     "Proven track record in database performance tuning and query optimization",
+     "Experience architecting microservices and cloud-native AWS solutions"
+    ],
+    "score": 65,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Developer",
+   "url": "https://grnh.se/8mp9s18x8us",
+   "workplace": "Remote"
   },
   "numerix:c61a8520b580": {
    "company": "NumeriX",
@@ -355258,6 +355674,43 @@
    "url": "https://www.naukri.com/job-listings-software-development-engineering-s-p-global-market-intelligence-mumbai-9-to-14-years-221026035050",
    "workplace": "Work From Office"
   },
+  "s-p-global-market-intelligence:70d01b1ee536": {
+   "company": "S&P Global Market Intelligence",
+   "first_seen": "2026-12-31",
+   "location": "Mumbai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "SQL",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led remediation for 1,200+ security vulnerabilities.",
+    "reasons": [
+     "6+ years of experience in backend systems",
+     "Senior Software Engineer title",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Application Developer",
+   "url": "https://www.naukri.com/job-listings-lead-application-developer-s-p-capital-iq-india-pvt-ltd-mumbai-4-to-8-years-311226924207",
+   "workplace": "Work From Office"
+  },
   "s-p-global-market-intelligence:c45d8fad496f": {
    "company": "S&P Global Market Intelligence",
    "first_seen": "2026-11-20",
@@ -380357,6 +380810,40 @@
    "url": "https://www.naukri.com/job-listings-lead-java-developer-srs-infoway-bengaluru-7-to-10-years-311226922778",
    "workplace": "Work From Office"
   },
+  "srs-infoway:01c1694c9090": {
+   "comp": "₹5L - ₹11L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Hyderabad, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and delivered Java modules for enterprise-scale systems.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of Java experience",
+     "Backend systems development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Very Urgent Hiring - Java Developer",
+   "url": "https://www.naukri.com/job-listings-very-urgent-hiring-java-developer-srs-infoway-hyderabad-5-to-7-years-311226923523",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:030eefc9e5fa": {
    "comp": "₹10L - ₹20L / yr",
    "company": "SRS Infoway",
@@ -380400,6 +380887,42 @@
    "title": "Senior Software Engineer",
    "url": "https://www.naukri.com/job-listings-senior-software-engineer-srs-infoway-pune-5-to-10-years-311226920446",
    "workplace": "Hybrid"
+  },
+  "srs-infoway:05343bb867a1": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "B2B technology integration",
+     "Core Java specific requirements"
+    ],
+    "keywords": [
+     "Java",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend development",
+     "REST API and microservices architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Core Java developer with B2B technology Integration",
+   "url": "https://www.naukri.com/job-listings-core-java-developer-with-b2b-technology-integration-srs-infoway-bengaluru-10-to-14-years-311226923419",
+   "workplace": "Work From Office"
   },
   "srs-infoway:0c42a4df92ed": {
    "company": "SRS Infoway",
@@ -380452,6 +380975,41 @@
    "title": "Java Full Stack Developer (React.js)",
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-react-js-srs-infoway-noida-hyderabad-gurugram-5-to-10-years-021226053055",
    "workplace": "Hybrid"
+  },
+  "srs-infoway:0e774a0d2bc9": {
+   "comp": "₹15L - ₹25L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Hyderabad, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to enable a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture background"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Java Developer",
+   "url": "https://www.naukri.com/job-listings-lead-java-developer-srs-infoway-hyderabad-7-to-10-years-311226922777",
+   "workplace": "Work From Office"
   },
   "srs-infoway:100fef84f8e5": {
    "company": "SRS Infoway",
@@ -380584,6 +381142,41 @@
    "url": "https://www.naukri.com/job-listings-java-back-end-developer-srs-infoway-bangalore-rural-7-to-10-years-091226056203",
    "workplace": "Hybrid"
   },
+  "srs-infoway:219737e138dc": {
+   "comp": "₹1.75L - ₹2.25L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Chennai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "ReactJS",
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "REST API and microservices architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "urgent hiring For Java with ReactJS Developer",
+   "url": "https://www.naukri.com/job-listings-urgent-hiring-for-java-with-reactjs-developer-srs-infoway-chennai-6-to-11-years-311226923560",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:24a4a812679a": {
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
@@ -380612,6 +381205,41 @@
    "title": "Senior Software Engineer",
    "url": "https://www.naukri.com/job-listings-senior-software-engineer-srs-infoway-hyderabad-5-to-10-years-311226918611",
    "workplace": "Hybrid"
+  },
+  "srs-infoway:2b992c507ec4": {
+   "comp": "₹15L - ₹25L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Chennai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led cross-functional teams to remediate 1,200+ security vulnerabilities.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Java Developer Lead | Contract To hire",
+   "url": "https://www.naukri.com/job-listings-java-developer-lead-contract-to-hire-srs-infoway-chennai-10-to-15-years-311226923431",
+   "workplace": "Work From Office"
   },
   "srs-infoway:312effa33e4c": {
    "company": "SRS Infoway",
@@ -380828,6 +381456,72 @@
    "title": "Backend Java Developer",
    "url": "https://www.naukri.com/job-listings-backend-java-developer-srs-infoway-bengaluru-6-to-8-years-311226917035",
    "workplace": "Hybrid"
+  },
+  "srs-infoway:3c105937b5bc": {
+   "comp": "₹15L - ₹22.5L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Chennai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Enterprise-scale backend systems"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Urgent Hiring - Senior Software Developer",
+   "url": "https://www.naukri.com/job-listings-urgent-hiring-senior-software-developer-srs-infoway-chennai-5-to-10-years-311226922845",
+   "workplace": "Work From Office"
+  },
+  "srs-infoway:3d98b5813353": {
+   "comp": "₹14L - ₹24L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 300ms.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of Java experience",
+     "Spring Boot microservices expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer | Contract",
+   "url": "https://www.naukri.com/job-listings-java-developer-contract-srs-infoway-bengaluru-8-to-10-years-311226923105",
+   "workplace": "Work From Office"
   },
   "srs-infoway:3f304cb4b35b": {
    "company": "SRS Infoway",
@@ -381084,6 +381778,79 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-srs-infoway-bengaluru-5-to-8-years-311226923171",
    "workplace": "Work From Office"
   },
+  "srs-infoway:5d5e10f96a76": {
+   "comp": "₹5L - ₹11L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Mumbai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience in Java backend development",
+     "Expertise in Spring Boot and Microservices architecture",
+     "Proven track record in enterprise-scale system design"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Very Urgent Hiring - Java Developer",
+   "url": "https://www.naukri.com/job-listings-very-urgent-hiring-java-developer-srs-infoway-mumbai-5-to-7-years-311226923217",
+   "workplace": "Work From Office"
+  },
+  "srs-infoway:5f657019766d": {
+   "comp": "₹14L - ₹24L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Hyderabad, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience in Java",
+     "Spring Boot microservices development",
+     "REST API design and optimization"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer | Contract",
+   "url": "https://www.naukri.com/job-listings-java-developer-contract-srs-infoway-hyderabad-8-to-10-years-311226922627",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:5f6c31819daf": {
    "comp": "₹14L - ₹24L / yr",
    "company": "SRS Infoway",
@@ -381098,6 +381865,41 @@
    "title": "Java Developer (Contract To Hire role)",
    "url": "https://www.naukri.com/job-listings-java-developer-contract-to-hire-role-srs-infoway-mumbai-4-to-9-years-311226919893",
    "workplace": "Hybrid"
+  },
+  "srs-infoway:64f022e7313b": {
+   "comp": "₹5L - ₹11L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Chennai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience in Java backend development",
+     "Expertise in Spring Boot and Microservices",
+     "Proven track record in enterprise-scale system design"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Very Urgent Hiring - Java Developer",
+   "url": "https://www.naukri.com/job-listings-very-urgent-hiring-java-developer-srs-infoway-chennai-5-to-7-years-311226923576",
+   "workplace": "Work From Office"
   },
   "srs-infoway:65a5ae3a9bad": {
    "comp": "₹8L - ₹18L / yr",
@@ -381126,6 +381928,40 @@
    "tier": "mid",
    "title": "Java Cloud Developer",
    "url": "https://www.naukri.com/job-listings-java-cloud-developer-srs-infoway-mumbai-5-to-10-years-311226919154",
+   "workplace": "Work From Office"
+  },
+  "srs-infoway:687a2ec65f17": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Gurugram, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led remediation for 1,200+ security vulnerabilities to enable a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java backend development",
+     "Spring Boot microservices"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Urgent Hiring !! Java Developer - Bangalore, Chennai, Gurugram",
+   "url": "https://www.naukri.com/job-listings-urgent-hiring-java-developer-bangalore-chennai-gurugram-srs-infoway-gurugram-4-to-7-years-311226922513",
    "workplace": "Work From Office"
   },
   "srs-infoway:6ee6f3002b46": {
@@ -381330,6 +382166,41 @@
    "url": "https://www.naukri.com/job-listings-java-lead-srs-infoway-bengaluru-9-to-14-years-311226921574",
    "workplace": "Work From Office"
   },
+  "srs-infoway:8b5b1759dca2": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of Java development",
+     "Experience with Spring Boot and REST APIs"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Urgent hiring For Java Developer",
+   "url": "https://www.naukri.com/job-listings-urgent-hiring-for-java-developer-srs-infoway-bengaluru-4-to-9-years-311226922877",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:8b64240f964e": {
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
@@ -381345,6 +382216,7 @@
    "workplace": "Work From Office"
   },
   "srs-infoway:8bc79ba1ace4": {
+   "comp": "₹8.5L - ₹15L / yr",
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Mumbai, India",
@@ -381418,6 +382290,41 @@
    "url": "https://www.naukri.com/job-listings-java-back-end-developer-srs-infoway-chennai-9-to-14-years-311226920420",
    "workplace": "Hybrid"
   },
+  "srs-infoway:8e154e12cc3f": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Experience with AWS cloud services",
+     "Background in microservices architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Cloud Developer",
+   "url": "https://www.naukri.com/job-listings-java-cloud-developer-srs-infoway-bengaluru-5-to-10-years-311226921975",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:90cb3fcc78bc": {
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
@@ -381433,6 +382340,7 @@
    "workplace": "Work From Office"
   },
   "srs-infoway:915c0c3c3fb3": {
+   "comp": "₹8.5L - ₹15L / yr",
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Hyderabad, India",
@@ -381482,6 +382390,40 @@
    "tier": "mid",
    "title": "Java Developer | Contract",
    "url": "https://www.naukri.com/job-listings-java-developer-contract-srs-infoway-chennai-10-to-15-years-311226921542",
+   "workplace": "Work From Office"
+  },
+  "srs-infoway:97ad1a3f4a83": {
+   "comp": "₹1.5L - ₹3L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Hyderabad, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java backend development",
+     "Spring Boot microservices"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Urgent hiring on Java Developers",
+   "url": "https://www.naukri.com/job-listings-urgent-hiring-on-java-developers-srs-infoway-hyderabad-6-to-11-years-311226922743",
    "workplace": "Work From Office"
   },
   "srs-infoway:9a0b226f91ef": {
@@ -381566,6 +382508,77 @@
    "url": "https://www.naukri.com/job-listings-immediate-hiring-for-senior-java-developer-srs-infoway-chennai-10-to-15-years-311226921597",
    "workplace": "Work From Office"
   },
+  "srs-infoway:9efb3843a1e8": {
+   "comp": "₹8L - ₹15L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Pune, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "GCP",
+     "Kubernetes",
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average fix time by 75% and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Enterprise-scale backend systems using Java and Spring Boot",
+     "Cloud experience with AWS"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Backend Engineer  Java & Cloud (GCP and Kubernetes)",
+   "url": "https://www.naukri.com/job-listings-senior-backend-engineer-java-cloud-gcp-and-kubernetes-srs-infoway-pune-6-to-10-years-311226923440",
+   "workplace": "Work From Office"
+  },
+  "srs-infoway:a702f26d062f": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 300ms.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of Java experience",
+     "Spring Boot microservices expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Developer",
+   "url": "https://www.naukri.com/job-listings-senior-java-developer-srs-infoway-bengaluru-5-to-10-years-311226921974",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:a8b3dfd782da": {
    "comp": "₹14L - ₹24L / yr",
    "company": "SRS Infoway",
@@ -381582,6 +382595,7 @@
    "workplace": "Hybrid"
   },
   "srs-infoway:ab8cb241538b": {
+   "comp": "₹13L - ₹23L / yr",
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Chennai, India",
@@ -381689,6 +382703,43 @@
    "url": "https://www.naukri.com/job-listings-software-developer-marklogic-srs-infoway-coimbatore-5-to-10-years-311226919666",
    "workplace": "Work From Office"
   },
+  "srs-infoway:bf0805d550de": {
+   "comp": "₹13L - ₹23L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Mumbai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience in Java",
+     "Spring Boot microservices development",
+     "REST API design and implementation"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-srs-infoway-mumbai-6-to-11-years-311226923340",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:bf6abd051031": {
    "comp": "₹10L - ₹15L / yr",
    "company": "SRS Infoway",
@@ -381719,6 +382770,38 @@
    "url": "https://www.naukri.com/job-listings-java-developer-contract-to-hire-role-srs-infoway-ahmedabad-4-to-9-years-311226919321",
    "workplace": "Hybrid"
   },
+  "srs-infoway:c1c6834bd8a1": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Clojure",
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot for a BPM platform, enabling automated task reassignment and reducing manual handoffs by 40%.",
+    "reasons": [
+     "Java backend expertise",
+     "Microservices architecture",
+     "Spring Boot development"
+    ],
+    "score": 45,
+    "verdict": "poor"
+   },
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Clojure Developer",
+   "url": "https://www.naukri.com/job-listings-clojure-developer-srs-infoway-bengaluru-4-to-9-years-311226922102",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:c21169756c81": {
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
@@ -381748,6 +382831,42 @@
    "url": "https://www.naukri.com/job-listings-java-developer-srs-infoway-pune-5-to-10-years-311226921866",
    "workplace": "Work From Office"
   },
+  "srs-infoway:c5507cb5bf85": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Hyderabad, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Collibra platform",
+     "Data governance"
+    ],
+    "keywords": [
+     "Java",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Backend systems architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Collibra Developer",
+   "url": "https://www.naukri.com/job-listings-collibra-developer-srs-infoway-hyderabad-5-to-8-years-311226922675",
+   "workplace": "Hybrid"
+  },
   "srs-infoway:c5b484951995": {
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
@@ -381763,6 +382882,7 @@
    "workplace": "Work From Office"
   },
   "srs-infoway:c8b261163d9a": {
+   "comp": "₹13L - ₹23L / yr",
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Hyderabad, India",
@@ -381774,6 +382894,40 @@
    "tier": "mid",
    "title": "Java Developer",
    "url": "https://www.naukri.com/job-listings-java-developer-srs-infoway-hyderabad-5-to-10-years-311226918315",
+   "workplace": "Work From Office"
+  },
+  "srs-infoway:cc4d8afde81d": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Gurugram, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "6+ years of experience in Java backend development",
+     "Expertise in Spring Boot and Microservices architecture",
+     "Proven track record in enterprise-scale system design"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Urgent hiring For Java Developer",
+   "url": "https://www.naukri.com/job-listings-urgent-hiring-for-java-developer-srs-infoway-gurugram-4-to-9-years-311226922875",
    "workplace": "Work From Office"
   },
   "srs-infoway:d10d068379e8": {
@@ -381938,6 +383092,41 @@
    "url": "https://www.naukri.com/job-listings-cmt-developer-srs-infoway-chennai-3-to-8-years-311226920165",
    "workplace": "Work From Office"
   },
+  "srs-infoway:dc8401b0ec0f": {
+   "comp": "₹14L - ₹24L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Mumbai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered enterprise-scale microservices in Java and Spring Boot, including a delegation service that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Enterprise backend system development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer | Contract",
+   "url": "https://www.naukri.com/job-listings-java-developer-contract-srs-infoway-mumbai-8-to-10-years-311226923277",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:dd895979ca5a": {
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
@@ -381997,6 +383186,41 @@
    "tier": "mid",
    "title": "Java Backend",
    "url": "https://www.naukri.com/job-listings-java-backend-srs-infoway-bengaluru-8-to-13-years-311226921920",
+   "workplace": "Work From Office"
+  },
+  "srs-infoway:e4fb7947fb2e": {
+   "comp": "₹1.75L - ₹2.25L / yr",
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Hyderabad, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "ReactJS",
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "REST APIs and Microservices architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "urgent hiring For Java with ReactJS Developer",
+   "url": "https://www.naukri.com/job-listings-urgent-hiring-for-java-with-reactjs-developer-srs-infoway-hyderabad-6-to-11-years-311226922841",
    "workplace": "Work From Office"
   },
   "srs-infoway:e54d28bb1ab2": {
@@ -382060,6 +383284,73 @@
    "url": "https://www.naukri.com/job-listings-cmt-developer-srs-infoway-bengaluru-3-to-8-years-311226921834",
    "workplace": "Work From Office"
   },
+  "srs-infoway:eb11831970da": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture background"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Urgent Hiring - Software Developer",
+   "url": "https://www.naukri.com/job-listings-urgent-hiring-software-developer-srs-infoway-bengaluru-5-to-9-years-311226922520",
+   "workplace": "Work From Office"
+  },
+  "srs-infoway:ecaf2ec80d0f": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Chennai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience in Java",
+     "Spring Boot microservices development",
+     "REST API design and optimization"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Urgent Hiring !! Java Developer - Bangalore, Chennai, Gurugram",
+   "url": "https://www.naukri.com/job-listings-urgent-hiring-java-developer-bangalore-chennai-gurugram-srs-infoway-chennai-4-to-7-years-311226922515",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:f00503b728ab": {
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
@@ -382107,6 +383398,38 @@
    "url": "https://www.naukri.com/job-listings-senior-backend-engineer-java-cloud-gcp-and-kubernetes-contract-srs-infoway-pune-8-to-10-years-311226921613",
    "workplace": "Work From Office"
   },
+  "srs-infoway:f12a41280efd": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Chennai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Smarts platform experience"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and remediated 1,200+ security vulnerabilities to enable a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "Microservices architecture and REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Smarts Developer",
+   "url": "https://www.naukri.com/job-listings-smarts-developer-srs-infoway-chennai-5-to-8-years-311226923557",
+   "workplace": "Work From Office"
+  },
   "srs-infoway:f1b0a88831c9": {
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
@@ -382134,6 +383457,38 @@
    "tier": "senior",
    "title": "Senior Full Stack Developer",
    "url": "https://www.naukri.com/job-listings-senior-full-stack-developer-srs-infoway-bengaluru-10-to-18-years-031126025013",
+   "workplace": "Hybrid"
+  },
+  "srs-infoway:f8062a6b02f7": {
+   "company": "SRS Infoway",
+   "first_seen": "2026-12-31",
+   "location": "Mumbai, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Collibra",
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led cross-functional teams to remediate 1,200+ security vulnerabilities.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot backend expertise",
+     "Enterprise-scale system architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Collibra Developer",
+   "url": "https://www.naukri.com/job-listings-collibra-developer-srs-infoway-mumbai-5-to-8-years-311226923306",
    "workplace": "Hybrid"
   },
   "srs-infoway:f930de4f5889": {
@@ -437207,6 +438562,44 @@
    "title": "Senior Software Engineer - Java Developer - Spark",
    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer---Java-Developer---Spark_R-569017"
   },
+  "wells-fargo:92d42a11b8c0": {
+   "company": "Wells Fargo",
+   "detail_url": "https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Software-Engineer--Java-Fullstack--Developer_R-593701",
+   "first_seen": "2026-12-31",
+   "location": "Bengaluru, India",
+   "match": {
+    "at": "2026-12-31",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend development",
+     "Fullstack experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security fix time by 75% and delivered a delegation microservice in Spring Boot that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "REST API and Microservices architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2026-12-22",
+   "role": "java",
+   "source": "workday",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer- Java Fullstack  Developer",
+   "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Lead-Software-Engineer--Java-Fullstack--Developer_R-593701"
+  },
   "wells-fargo:942ec2c25b3b": {
    "company": "Wells Fargo",
    "detail_url": "https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer---Performance-Testing_R-581229-1",
@@ -451182,7 +452575,7 @@
   },
   "Amazon": {
    "best": 247,
-   "last": 228,
+   "last": 230,
    "last_ok": "2026-12-31"
   },
   "Applied Materials": {
@@ -451247,8 +452640,8 @@
   },
   "Citi": {
    "best": 292,
-   "last": 0,
-   "last_ok": "2026-12-28"
+   "last": 100,
+   "last_ok": "2026-12-31"
   },
   "Cloudflare": {
    "best": 561,
@@ -451262,7 +452655,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 682,
+   "last": 683,
    "last_ok": "2026-12-31"
   },
   "Datadog": {
@@ -451322,7 +452715,7 @@
   },
   "Google": {
    "best": 105,
-   "last": 100,
+   "last": 97,
    "last_ok": "2026-12-31"
   },
   "Groww": {
@@ -451362,7 +452755,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 282,
-   "last": 97,
+   "last": 94,
    "last_ok": "2026-12-31"
   },
   "Intel": {
@@ -451377,7 +452770,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 482,
-   "last": 59,
+   "last": 57,
    "last_ok": "2026-12-31"
   },
   "Lowe's": {
@@ -451407,7 +452800,7 @@
   },
   "MongoDB": {
    "best": 456,
-   "last": 431,
+   "last": 427,
    "last_ok": "2026-12-31"
   },
   "Morgan Stanley": {
@@ -451422,17 +452815,17 @@
   },
   "Naukri (JobSpy)": {
    "best": 399,
-   "last": 349,
+   "last": 359,
    "last_ok": "2026-12-31"
   },
   "Netskope": {
    "best": 151,
-   "last": 127,
+   "last": 126,
    "last_ok": "2026-12-31"
   },
   "New Relic": {
    "best": 58,
-   "last": 34,
+   "last": 35,
    "last_ok": "2026-12-31"
   },
   "NielsenIQ": {
@@ -451472,7 +452865,7 @@
   },
   "PubMatic": {
    "best": 86,
-   "last": 83,
+   "last": 82,
    "last_ok": "2026-12-31"
   },
   "Red Hat": {
@@ -451492,17 +452885,17 @@
   },
   "Sabre": {
    "best": 44,
-   "last": 1,
+   "last": 0,
    "last_ok": "2026-12-31"
   },
   "Salesforce": {
    "best": 113,
-   "last": 66,
+   "last": 65,
    "last_ok": "2026-12-31"
   },
   "Samsara": {
    "best": 340,
-   "last": 305,
+   "last": 307,
    "last_ok": "2026-12-31"
   },
   "Sarvam AI": {
@@ -451547,7 +452940,7 @@
   },
   "Toast": {
    "best": 361,
-   "last": 288,
+   "last": 283,
    "last_ok": "2026-12-31"
   },
   "Twilio": {
@@ -451567,8 +452960,8 @@
   },
   "Wells Fargo": {
    "best": 123,
-   "last": 0,
-   "last_ok": "2026-12-28"
+   "last": 24,
+   "last_ok": "2026-12-31"
   },
   "Workday": {
    "best": 29,
@@ -451596,6 +452989,6 @@
    "last_ok": "2026-12-26"
   }
  },
- "updated": "2026-12-31T17:11:07Z",
+ "updated": "2026-12-31T22:42:55Z",
  "version": 1
 }
