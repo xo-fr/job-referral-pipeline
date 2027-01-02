@@ -222851,6 +222851,39 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-indihire-consultants-pune-chennai-4-to-9-years-151026034321",
    "workplace": "Hybrid"
   },
+  "indihire-consultants:0e5125f237ef": {
+   "company": "Indihire Consultants",
+   "first_seen": "2027-01-02",
+   "location": "Hyderabad, Gurugram, Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Full-stack development"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for a security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Backend systems expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2027-01-01",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Full-Stack Engineer",
+   "url": "https://www.naukri.com/job-listings-senior-full-stack-engineer-indihire-consultants-hyderabad-gurugram-bengaluru-3-to-5-years-231226019503",
+   "workplace": "Work From Office"
+  },
   "indihire-consultants:4769d7be002a": {
    "comp": "₹20L - ₹32.5L / yr",
    "company": "Indihire Consultants",
@@ -228180,6 +228213,40 @@
    "title": "Java Full Stack Developer- PAN INDIA (0-2 Years Exp)",
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-pan-india-0-2-years-exp-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226023578",
    "workplace": "Hybrid"
+  },
+  "infosys:3d41d1c9922b": {
+   "company": "Infosys",
+   "first_seen": "2027-01-02",
+   "location": "KA, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "description",
+    "gaps": [],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "REST APIs",
+     "Spring Data JPA"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience with Java and Spring Boot",
+     "Designed and delivered microservices for BPM platforms",
+     "Implemented REST APIs with Spring Data JPA and Hibernate"
+    ],
+    "score": 100,
+    "verdict": "strong"
+   },
+   "posted_at": "2027-01-01",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-258542&sourceId=4010"
   },
   "infosys:3e834d2a9329": {
    "company": "Infosys",
@@ -234499,6 +234566,44 @@
    "tier": "mid",
    "title": "Java Cloud Developer",
    "url": "https://www.linkedin.com/jobs/view/4471943682"
+  },
+  "infosys:dd784d64f65d": {
+   "company": "Infosys",
+   "first_seen": "2027-01-02",
+   "location": "KA, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "description",
+    "gaps": [
+     "CCaaS implementation experience",
+     "Voice technologies (VoIP, SIP, WebRTC)",
+     "iPaaS platforms (MuleSoft, Boomi)"
+    ],
+    "keywords": [
+     "Java",
+     "REST API",
+     "Postman",
+     "OAuth 2.0",
+     "Python"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and engineered a custom OAuth 2.0 middleware API securing access to 10+ services.",
+    "reasons": [
+     "Java and REST API development experience",
+     "OAuth 2.0 middleware integration",
+     "Enterprise-scale backend architecture"
+    ],
+    "score": 55,
+    "verdict": "stretch"
+   },
+   "posted_at": "2027-01-01",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Implementation Consultant and Integration Developer",
+   "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-258534&sourceId=4010"
   },
   "infosys:dd9c3df745dc": {
    "company": "Infosys",
@@ -251534,6 +251639,45 @@
    "tier": "senior",
    "title": "Software Engineer III - Fullstack, AWS",
    "url": "https://JPMorganChase.contacthr.com/154493745"
+  },
+  "jpmorganchase:97f70d07fc10": {
+   "company": "JPMorganChase",
+   "detail_url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4507897912",
+   "first_seen": "2027-01-02",
+   "location": "Bengaluru, Karnataka, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "description",
+    "gaps": [
+     "Apache Kafka",
+     "Payments domain",
+     "Kubernetes"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "Microservices",
+     "REST API",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average fix time by 75% and led the delivery of a Spring Boot microservice that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot microservices development",
+     "AI-driven remediation workflow and LLM experience"
+    ],
+    "score": 80,
+    "verdict": "good"
+   },
+   "posted_at": "2027-01-01",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer-Java Backend / Full Stack Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4507897912"
   },
   "jpmorganchase:984888d89a53": {
    "company": "JPMorganChase",
@@ -279604,6 +279748,37 @@
    "tier": "senior",
    "title": "Senior Software Development Engineer| NR-2026-0280 (0)",
    "url": "https://www.linkedin.com/jobs/view/4484081165"
+  },
+  "mediamint:7090cdb2d787": {
+   "company": "Mediamint",
+   "first_seen": "2027-01-02",
+   "location": "Hyderabad, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average fix time by 75% and delivered a delegation microservice that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture background"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
+   "posted_at": "2027-01-01",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Platform Engineer",
+   "url": "https://www.naukri.com/job-listings-platform-engineer-mediamint-hyderabad-2-to-7-years-010127008452",
+   "workplace": "Work From Office"
   },
   "mediamint:a628ebf105e9": {
    "company": "MediaMint",
@@ -383987,6 +384162,29 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Mumbai, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "AWS",
+     "Microservices",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Extensive background in AWS cloud services",
+     "Proven track record in microservices architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384036,6 +384234,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Noida, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Architected enterprise-scale backend systems",
+     "Full description"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384050,6 +384268,27 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot for a BPM platform, enabling automated task reassignment and reducing manual handoffs by 40%.",
+    "reasons": [
+     "Java development experience",
+     "Spring Boot microservices",
+     "REST API design"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384079,6 +384318,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Hyderabad, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture background"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384094,6 +384353,23 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Gurugram, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time by 75% and delivered a delegation microservice that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "software",
    "soft_dedupe": true,
@@ -384108,6 +384384,27 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Hyderabad, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered enterprise-scale backend systems using Java and Spring Boot, including a delegation microservice that reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "AWS cloud infrastructure experience"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384123,6 +384420,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "React",
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "Microservices architecture and REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384137,6 +384454,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Ahmedabad, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to enable a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of Java experience",
+     "Spring Boot microservices expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384223,6 +384560,25 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384272,6 +384628,31 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Fullstack development"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "SQL",
+     "REST API",
+     "AWS"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected an AI-driven remediation workflow that cut average security vulnerability fix time by 75% and enabled a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture background"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "fullstack",
    "soft_dedupe": true,
@@ -384396,6 +384777,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Ahmedabad, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "MarkLogic",
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and remediated 1,200+ security vulnerabilities to support a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Enterprise-scale backend development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "software",
    "soft_dedupe": true,
@@ -384449,6 +384850,27 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Chennai, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience in Java",
+     "Spring Boot microservices development",
+     "REST API design and optimization"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384551,6 +384973,28 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Chennai, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "REST API and microservices development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384565,6 +385009,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Chennai, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a no-fix vulnerability support system for the Nexpose security console, which directly enabled a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384651,6 +385115,28 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of Java backend experience",
+     "Spring Boot microservices development",
+     "REST API design and optimization"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384666,6 +385152,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Chennai, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend development",
+     "Microservices and REST API architecture"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384716,6 +385222,23 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "software",
    "soft_dedupe": true,
@@ -384731,6 +385254,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Hyderabad, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot for a BPM platform, enabling automated task reassignment and reducing manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java backend development",
+     "Spring Boot microservices"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384746,6 +385289,28 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Coimbatore, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot expertise",
+     "Microservices and REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384760,6 +385325,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Coimbatore, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "MarkLogic"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend expertise",
+     "Microservices and REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "software",
    "soft_dedupe": true,
@@ -384812,6 +385397,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Pune, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384827,6 +385432,29 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Ahmedabad, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Experience architecting microservices and REST APIs",
+     "Background in enterprise-scale backend systems"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384873,6 +385501,27 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Chennai, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "MarkLogic",
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot for a BPM platform, reducing manual handoffs by 40%.",
+    "reasons": [
+     "6+ years of experience architecting backend systems",
+     "Java and Spring Boot expertise",
+     "Microservices architecture experience"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "software",
    "soft_dedupe": true,
@@ -384888,6 +385537,29 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Pune, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "Microservices",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and delivered a delegation microservice in Spring Boot for a BPM platform, reducing manual handoffs by 40% and optimizing REST API latency by 28%.",
+    "reasons": [
+     "6+ years of experience in Java",
+     "Spring Boot microservices development",
+     "Enterprise-scale backend systems"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384938,6 +385610,28 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Angular",
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through request restructuring and Redis caching.",
+    "reasons": [
+     "Java backend expertise",
+     "Spring Boot microservices",
+     "REST API development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -384953,6 +385647,28 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Hyderabad, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of Java backend experience",
+     "Spring Boot microservices development",
+     "REST API and Oracle SQL optimization"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -385001,6 +385717,23 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led the remediation of 1,200+ security vulnerabilities to secure a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Backend systems expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "backend",
    "soft_dedupe": true,
@@ -385016,6 +385749,30 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Pune, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "Frontend framework",
+     "Full stack experience"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of experience in Java and Spring Boot",
+     "Backend development for enterprise-scale systems",
+     "Experience with REST APIs and microservices"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -385030,6 +385787,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Coimbatore, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a no-fix vulnerability support system that directly enabled a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Enterprise-scale backend development"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -385045,6 +385822,25 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Chennai, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and led a team to remediate 1,200+ security vulnerabilities.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience in Java backend systems",
+     "Experience with Spring Boot and Microservices"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -385231,6 +386027,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "REST API"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Java and Spring Boot backend development",
+     "REST API design and optimization"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -385245,6 +386061,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Bengaluru, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot that enabled automated task reassignment and reduced manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer title",
+     "6+ years of experience",
+     "Java and Spring Boot expertise"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -385455,6 +386291,27 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Pune, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description",
+     "GCP",
+     "Kubernetes"
+    ],
+    "keywords": [
+     "Java"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped no-fix vulnerability support for the Nexpose security console, directly enabling a $10M ARR renewal.",
+    "reasons": [
+     "Senior Software Engineer with 6+ years of experience",
+     "Enterprise-scale backend systems using Java and Spring Boot",
+     "Cloud experience with AWS"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -385501,6 +386358,28 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Gurugram, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot",
+     "REST API",
+     "SQL"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected a delegation microservice in Spring Boot that reduced manual handoffs by 40% and optimized REST API latency by 28% through Redis caching and JVM tuning.",
+    "reasons": [
+     "6+ years of Java backend experience",
+     "Spring Boot microservices development",
+     "REST API and Oracle SQL optimization"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -385562,6 +386441,26 @@
    "company": "SRS Infoway",
    "first_seen": "2026-12-31",
    "location": "Coimbatore, India",
+   "match": {
+    "at": "2027-01-02",
+    "basis": "title",
+    "gaps": [
+     "Full description"
+    ],
+    "keywords": [
+     "Java",
+     "Spring Boot"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "pitch": "I architected and shipped a delegation microservice in Spring Boot for a BPM platform, enabling automated task reassignment and reducing manual handoffs by 40%.",
+    "reasons": [
+     "Senior Software Engineer experience",
+     "Java and Spring Boot expertise",
+     "Microservices architecture background"
+    ],
+    "score": 60,
+    "verdict": "stretch"
+   },
    "posted_at": "2026-12-31",
    "role": "java",
    "soft_dedupe": true,
@@ -451971,6 +452870,7 @@
   },
   "zensar-technologies:7bfffa63437b": {
    "company": "Zensar Technologies",
+   "employment_type": "Full-time",
    "first_seen": "2026-12-31",
    "location": "India",
    "posted_at": "2026-12-31",
@@ -454845,17 +455745,17 @@
   "Agoda": {
    "best": 357,
    "last": 285,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Airbnb": {
    "best": 217,
    "last": 197,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Amazon": {
    "best": 247,
    "last": 230,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Applied Materials": {
    "best": 134,
@@ -454870,7 +455770,7 @@
   "Atlan": {
    "best": 10,
    "last": 6,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Autodesk": {
    "best": 33,
@@ -454900,12 +455800,12 @@
   "CRED": {
    "best": 16,
    "last": 12,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Capital One": {
    "best": 264,
    "last": 217,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Ciena": {
    "best": 16,
@@ -454925,22 +455825,22 @@
   "Cloudflare": {
    "best": 561,
    "last": 531,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Coinbase": {
    "best": 286,
    "last": 211,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Databricks": {
    "best": 929,
    "last": 683,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Datadog": {
    "best": 445,
    "last": 373,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Deutsche Bank": {
    "best": 160,
@@ -454950,22 +455850,22 @@
   "Druva": {
    "best": 35,
    "last": 19,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Elastic": {
    "best": 430,
    "last": 293,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Expedia": {
    "best": 134,
    "last": 73,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Experian": {
    "best": 100,
    "last": 100,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Fidelity": {
    "best": 18,
@@ -454975,32 +455875,32 @@
   "Fivetran": {
    "best": 210,
    "last": 169,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Flexport": {
    "best": 236,
    "last": 236,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Freshworks": {
    "best": 100,
    "last": 100,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "GitLab": {
    "best": 259,
    "last": 242,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Google": {
    "best": 105,
    "last": 97,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Groww": {
    "best": 11,
    "last": 9,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "HP": {
    "best": 99,
@@ -455010,32 +455910,32 @@
   "HackerRank": {
    "best": 33,
    "last": 30,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Harvey": {
    "best": 395,
    "last": 324,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Hevo Data": {
    "best": 55,
    "last": 38,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "HighRadius": {
    "best": 80,
    "last": 58,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "InMobi": {
    "best": 82,
    "last": 55,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Indeed India (JobSpy)": {
    "best": 282,
-   "last": 64,
-   "last_ok": "2027-01-01"
+   "last": 59,
+   "last_ok": "2027-01-02"
   },
   "Intel": {
    "best": 202,
@@ -455045,12 +455945,12 @@
   "Komodo Health": {
    "best": 28,
    "last": 21,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "LinkedIn (JobSpy)": {
    "best": 482,
    "last": 47,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Lowe's": {
    "best": 166,
@@ -455065,22 +455965,22 @@
   "Meesho": {
    "best": 65,
    "last": 61,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Mindtickle": {
    "best": 22,
    "last": 16,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Mixpanel": {
    "best": 66,
    "last": 42,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "MongoDB": {
    "best": 456,
    "last": 426,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -455094,23 +455994,23 @@
   },
   "Naukri (JobSpy)": {
    "best": 399,
-   "last": 337,
-   "last_ok": "2027-01-01"
+   "last": 333,
+   "last_ok": "2027-01-02"
   },
   "Netskope": {
    "best": 151,
    "last": 126,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "New Relic": {
    "best": 58,
-   "last": 35,
-   "last_ok": "2027-01-01"
+   "last": 34,
+   "last_ok": "2027-01-02"
   },
   "NielsenIQ": {
    "best": 100,
    "last": 100,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Nike": {
    "best": 175,
@@ -455120,7 +456020,7 @@
   "Notion": {
    "best": 179,
    "last": 174,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Nvidia": {
    "best": 169,
@@ -455130,7 +456030,7 @@
   "Okta": {
    "best": 399,
    "last": 306,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "PayPal": {
    "best": 170,
@@ -455140,12 +456040,12 @@
   "Paytm": {
    "best": 206,
    "last": 189,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "PubMatic": {
    "best": 86,
    "last": 82,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Red Hat": {
    "best": 10,
@@ -455154,13 +456054,13 @@
   },
   "Roblox": {
    "best": 277,
-   "last": 251,
-   "last_ok": "2027-01-01"
+   "last": 247,
+   "last_ok": "2027-01-02"
   },
   "Rubrik": {
    "best": 241,
    "last": 239,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Sabre": {
    "best": 44,
@@ -455170,32 +456070,32 @@
   "Salesforce": {
    "best": 113,
    "last": 65,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Samsara": {
    "best": 340,
-   "last": 306,
-   "last_ok": "2027-01-01"
+   "last": 311,
+   "last_ok": "2027-01-02"
   },
   "Sarvam AI": {
    "best": 59,
    "last": 48,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "ServiceNow": {
    "best": 100,
    "last": 1,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Sigmoid": {
    "best": 49,
    "last": 46,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Snowflake": {
    "best": 417,
    "last": 390,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "State Street": {
    "best": 161,
@@ -455204,8 +456104,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 717,
-   "last_ok": "2027-01-01"
+   "last": 716,
+   "last_ok": "2027-01-02"
   },
   "Target": {
    "best": 76,
@@ -455220,22 +456120,22 @@
   "Toast": {
    "best": 361,
    "last": 283,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Twilio": {
    "best": 145,
    "last": 111,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Verizon": {
    "best": 149,
    "last": 115,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Waymo": {
    "best": 382,
    "last": 292,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Wells Fargo": {
    "best": 123,
@@ -455250,17 +456150,17 @@
   "Yugabyte": {
    "best": 21,
    "last": 21,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Zeta": {
    "best": 38,
    "last": 31,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Zscaler": {
    "best": 396,
    "last": 303,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "eBay": {
    "best": 103,
@@ -455268,6 +456168,6 @@
    "last_ok": "2026-12-26"
   }
  },
- "updated": "2027-01-01T17:16:12Z",
+ "updated": "2027-01-02T02:01:18Z",
  "version": 1
 }
